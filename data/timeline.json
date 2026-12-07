@@ -600,5 +600,364 @@
     "status": "confirmed",
     "date_basis": "date du document du corpus ou de la prise de parole, premier événement vérifiable retenu",
     "summary": "Gil Avérous, maire de Châteauroux et président de la Métropole, défend le projet pour ses retombées économiques et annonce des garanties qui restent à documenter."
+  },
+  {
+    "id": "timeline_actor_0030",
+    "actor_id": "actor_0030",
+    "event_type": "first_documented_position",
+    "date": "2026-11-02",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_38",
+      "source_qual_w5"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Première date précise ajoutée à partir du corpus de mise à jour ; antériorité possible.",
+    "summary": "RTE est maître d'ouvrage du raccordement, participe aux réunions et visites ; scénario initial 120 MW à 225 kV, puis 300 MW et jusqu'à 1 200 MW à 400 kV. Les annonces de financement doivent être rapprochées des périmètres précis ; rôle technique, non avis sur l'opportunité du centre."
+  },
+  {
+    "id": "timeline_actor_0036",
+    "actor_id": "actor_0036",
+    "event_type": "first_documented_position",
+    "date": "2026-11-09",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_35"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Première date précise ajoutée à partir du corpus de mise à jour ; antériorité possible.",
+    "summary": "Jean-Louis Laure, garant, explique le recours aux rencontres de proximité et aux formats accessibles ; rappelle que la concertation n'est pas un référendum. Aucun avis sur l'opportunité du site."
+  },
+  {
+    "id": "timeline_actor_0119",
+    "actor_id": "actor_0119",
+    "event_type": "first_documented_position",
+    "date": "2026-11-09",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_16",
+      "source_ozans_20261207_29"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Première date précise ajoutée à partir du corpus de mise à jour ; antériorité possible.",
+    "summary": "Olivier Delcourt, cadre Google, défend les usages numériques et présente les mesures de refroidissement, le respect des règles acoustiques et la réduction possible d'activité en canicule ; engagements à vérifier dans les études."
+  },
+  {
+    "id": "timeline_actor_ozans_leaument",
+    "actor_id": "actor_ozans_leaument",
+    "event_type": "first_documented_position",
+    "date": "2026-11-10",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_33"
+    ],
+    "confidence": "medium",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Membre d'Ozans dire non, demande le 10 novembre des réponses sur eau, bruit, fioul et emplois ; graphie Léoment dans le chapeau de l'article, identité à confirmer."
+  },
+  {
+    "id": "timeline_actor_0132",
+    "actor_id": "actor_0132",
+    "event_type": "first_documented_position",
+    "date": "2026-11-13",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_21"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Première date précise ajoutée à partir du corpus de mise à jour ; antériorité possible.",
+    "summary": "The Shift Project fournit un éclairage technique et alerte lors de la table ronde sur la croissance nationale des besoins électriques et les conflits d'usage ; aucune opposition institutionnelle propre au seul site n'est déduite."
+  },
+  {
+    "id": "timeline_actor_ozans_afonso_marques",
+    "actor_id": "actor_ozans_afonso_marques",
+    "event_type": "first_documented_position",
+    "date": "2026-11-13",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_21"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Sociologue intervenant à la table ronde sur les infrastructures numériques, leur logistique mondiale et la contestation ; pas de prise de position locale établie."
+  },
+  {
+    "id": "timeline_actor_ozans_arkwright",
+    "actor_id": "actor_ozans_arkwright",
+    "event_type": "first_documented_position",
+    "date": "2026-11-13",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_21"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Directeur d'Engie Green, souligne les efforts de Google en matière de décarbonation lors de la table ronde des enjeux globaux."
+  },
+  {
+    "id": "timeline_actor_ozans_engie",
+    "actor_id": "actor_ozans_engie",
+    "event_type": "first_documented_position",
+    "date": "2026-11-13",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_23",
+      "source_ozans_20261207_17",
+      "source_ozans_20261207_19",
+      "source_ozans_20261207_20",
+      "source_ozans_20261207_22",
+      "source_ozans_20261207_24",
+      "source_ozans_20261207_25",
+      "source_ozans_20261207_27"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Signe un protocole d'accord avec Google le 13 novembre pour étudier EnR, flexibilité, batteries et chaleur fatale ; partenaire potentiel, sous réserve d'accords ultérieurs."
+  },
+  {
+    "id": "timeline_actor_ozans_france_datacenter",
+    "actor_id": "actor_ozans_france_datacenter",
+    "event_type": "first_documented_position",
+    "date": "2026-11-13",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_21"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Filière représentée par Michaël Reffay à la table ronde ; arguments nationaux, pas de position institutionnelle propre au site établie."
+  },
+  {
+    "id": "timeline_actor_ozans_karcanias",
+    "actor_id": "actor_ozans_karcanias",
+    "event_type": "first_documented_position",
+    "date": "2026-11-13",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_23"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Responsable énergie et infrastructure EMEA de Google, présente les objectifs de flexibilité, énergie propre et efficacité énergétique pour le projet."
+  },
+  {
+    "id": "timeline_actor_ozans_neviaski",
+    "actor_id": "actor_ozans_neviaski",
+    "event_type": "first_documented_position",
+    "date": "2026-11-13",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_23"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Directeur général adjoint d'Engie, défend une approche énergétique intégrée pour le projet dans le communiqué du 13 novembre."
+  },
+  {
+    "id": "timeline_actor_ozans_reffay",
+    "actor_id": "actor_ozans_reffay",
+    "event_type": "first_documented_position",
+    "date": "2026-11-13",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_21"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Délégué général de France Datacenter, défend le développement national des centres de données et conteste le risque de conflit d'usage ; pas d'avis individuel explicite sur le seul site."
+  },
+  {
+    "id": "timeline_actor_ozans_crublier",
+    "actor_id": "actor_ozans_crublier",
+    "event_type": "first_documented_position",
+    "date": "2026-11-17",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_18"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Nouveau maire d'Étrechet, élu le 14 novembre selon le compte rendu du conseil du 17 ; appelle à l'apaisement, reconnaît le caractère clivant des grands projets. Pas de soutien ou refus explicite."
+  },
+  {
+    "id": "timeline_actor_ozans_wunsch",
+    "actor_id": "actor_ozans_wunsch",
+    "event_type": "first_documented_position",
+    "date": "2026-11-17",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_18"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Conseillère RN, critique au conseil du 17 novembre le passage en force ressenti et la confiance fragilisée ; pas de refus de principe du campus établi."
+  },
+  {
+    "id": "timeline_actor_ozans_bouet",
+    "actor_id": "actor_ozans_bouet",
+    "event_type": "first_documented_position",
+    "date": "2026-11-25",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_10"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Chargé d'étude concertation RTE, présente les scénarios électriques à la visite du 25 novembre ; rôle technique sans position sur le centre."
+  },
+  {
+    "id": "timeline_actor_ozans_bruno_aucante",
+    "actor_id": "actor_ozans_bruno_aucante",
+    "event_type": "first_documented_position",
+    "date": "2026-11-25",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_8"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Membre d'Ozans dire non, explique la demande de suspendre la concertation jusqu'à production de données chiffrées."
+  },
+  {
+    "id": "timeline_actor_ozans_critical_building",
+    "actor_id": "actor_ozans_critical_building",
+    "event_type": "first_documented_position",
+    "date": "2026-11-25",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_10"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Entreprise d'assistance à maîtrise d'ouvrage représentée lors de la visite du 25 novembre ; rôle documenté sans déclaration institutionnelle autonome."
+  },
+  {
+    "id": "timeline_actor_ozans_descartes",
+    "actor_id": "actor_ozans_descartes",
+    "event_type": "first_documented_position",
+    "date": "2026-11-25",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_10"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Assistant à maîtrise d'ouvrage chez Critical Building, présente le 25 novembre le projet, les dispositions paysagères et acoustiques et les retombées envisagées."
+  },
+  {
+    "id": "timeline_actor_ozans_ferreira",
+    "actor_id": "actor_ozans_ferreira",
+    "event_type": "first_documented_position",
+    "date": "2026-11-25",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_11"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Membre de Google France, décrit les publics rencontrés le 25 novembre au centre commercial ; rôle sans avis personnel explicite."
+  },
+  {
+    "id": "timeline_actor_ozans_sdt",
+    "actor_id": "actor_ozans_sdt",
+    "event_type": "first_documented_position",
+    "date": "2026-11-25",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_8"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Participe à l'appel commun à suspendre la concertation après l'atelier environnemental."
+  },
+  {
+    "id": "timeline_actor_ozans_beal_gellez",
+    "actor_id": "actor_ozans_beal_gellez",
+    "event_type": "first_documented_position",
+    "date": "2026-11-28",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_7"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Étudiant en gestion de l'eau, questionne les usages et la part d'IA lors de la rencontre du 28 novembre ; pas de refus explicite."
+  },
+  {
+    "id": "timeline_actor_ozans_cetra",
+    "actor_id": "actor_ozans_cetra",
+    "event_type": "first_documented_position",
+    "date": "2026-11-28",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_7"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Lors de la rencontre du marché du 28 novembre, critique l'absence d'études d'impact et les réponses vagues ; refus définitif du site non établi."
+  },
+  {
+    "id": "timeline_actor_ozans_delattre",
+    "actor_id": "actor_ozans_delattre",
+    "event_type": "first_documented_position",
+    "date": "2026-11-28",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_7"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Riverain/citoyen cité au marché du 28 novembre, soutient explicitement l'implantation en France plutôt qu'ailleurs ; catégorie modifiée vers acteurs individuels existante."
+  },
+  {
+    "id": "timeline_actor_ozans_patrice_brunet",
+    "actor_id": "actor_ozans_patrice_brunet",
+    "event_type": "first_documented_position",
+    "date": "2026-12-02",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_5"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Membre d'Ozans dire non, l'un des sept citoyens ayant mandaté un cabinet d'avocats le 2 décembre ; demande suspension et expertises indépendantes."
+  },
+  {
+    "id": "timeline_actor_ozans_sept_citoyens",
+    "actor_id": "actor_ozans_sept_citoyens",
+    "event_type": "first_documented_position",
+    "date": "2026-12-02",
+    "date_precision": "day",
+    "source_ids": [
+      "source_ozans_20261207_5"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date explicite de la prise de parole ou de l'événement rapporté dans le corpus ; première apparition datée repérée, pas nécessairement première position historique.",
+    "summary": "Groupe de sept citoyens mandatant un cabinet d'avocats pour saisir la CNDP et ses garants ; seul Patrice Brunet est identifié dans l'article. Pas de recours juridictionnel déposé établi."
   }
 ]

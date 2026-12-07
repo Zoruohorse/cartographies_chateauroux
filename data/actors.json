@@ -29,7 +29,7 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "associations",
     "display_in_cards": true
   },
@@ -83,7 +83,7 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "associations",
     "display_in_cards": true
   },
@@ -101,7 +101,7 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "associations",
     "display_in_cards": true
   },
@@ -173,7 +173,7 @@
     "categories": [
       "opposants"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "other",
     "display_in_cards": true
   },
@@ -227,7 +227,7 @@
     "categories": [
       "opposants"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "other",
     "display_in_cards": true
   },
@@ -245,7 +245,7 @@
     "categories": [
       "elus-fav"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "elus",
     "display_in_cards": true
   },
@@ -299,7 +299,7 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "entreprises",
     "display_in_cards": true
   },
@@ -335,7 +335,7 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "entreprises",
     "display_in_cards": true
   },
@@ -371,7 +371,7 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "entreprises",
     "display_in_cards": true
   },
@@ -389,7 +389,7 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "institutions",
     "display_in_cards": true
   },
@@ -425,7 +425,7 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "institutions",
     "display_in_cards": true
   },
@@ -587,7 +587,7 @@
     "categories": [
       "elus-opp"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "elus",
     "display_in_cards": true
   },
@@ -731,7 +731,7 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "collectivites",
     "display_in_cards": true
   },
@@ -768,7 +768,7 @@
       "porteurs"
     ],
     "timeline_category": "entreprises",
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "display_in_cards": true
   },
   {
@@ -786,7 +786,7 @@
       "elus-opp"
     ],
     "timeline_category": "elus",
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "display_in_cards": true
   },
   {
@@ -876,7 +876,7 @@
       "porteurs"
     ],
     "timeline_category": "entreprises",
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "display_in_cards": true
   },
   {
@@ -912,7 +912,7 @@
     ],
     "timeline_category": "other",
     "display_in_cards": true,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0120",
@@ -1002,7 +1002,7 @@
     ],
     "timeline_category": "associations",
     "display_in_cards": true,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0125",
@@ -1146,6 +1146,474 @@
     ],
     "timeline_category": "associations",
     "display_in_cards": true,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_patrice_brunet",
+    "type": "actor",
+    "name": "Patrice Brunet",
+    "short_name": "Patrice Brunet",
+    "description": "Membre d'Ozans dire non, l'un des sept citoyens ayant mandaté un cabinet d'avocats le 2 décembre ; demande suspension et expertises indépendantes.",
+    "roles": [
+      {
+        "label": "Membre d'Ozans dire non, l'un des sept citoyens ayant mandaté un cabinet d'avocats le 2 décembre ; demande suspension et expertises indépendantes."
+      }
+    ],
+    "categories": [
+      "opposants"
+    ],
+    "timeline_category": "associations",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_bruno_aucante",
+    "type": "actor",
+    "name": "Bruno Aucante",
+    "short_name": "Bruno Aucante",
+    "description": "Membre d'Ozans dire non, explique la demande de suspendre la concertation jusqu'à production de données chiffrées.",
+    "roles": [
+      {
+        "label": "Membre d'Ozans dire non, explique la demande de suspendre la concertation jusqu'à production de données chiffrées."
+      }
+    ],
+    "categories": [
+      "opposants"
+    ],
+    "timeline_category": "associations",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_sdt",
+    "type": "actor",
+    "name": "Les Soulèvements de la Terre",
+    "short_name": "Les Soulèvements de la Terre",
+    "description": "Participe à l'appel commun à suspendre la concertation après l'atelier environnemental.",
+    "roles": [
+      {
+        "label": "Participe à l'appel commun à suspendre la concertation après l'atelier environnemental."
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "timeline_category": "associations",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_sept_citoyens",
+    "type": "actor",
+    "name": "Sept citoyens mandants (démarche juridique)",
+    "short_name": "Sept citoyens mandants (démarche juridique)",
+    "description": "Groupe de sept citoyens mandatant un cabinet d'avocats pour saisir la CNDP et ses garants ; seul Patrice Brunet est identifié dans l'article. Pas de recours juridictionnel déposé établi.",
+    "roles": [
+      {
+        "label": "Groupe de sept citoyens mandatant un cabinet d'avocats pour saisir la CNDP et ses garants ; seul Patrice Brunet est identifié dans l'article. Pas de recours juridictionnel déposé établi."
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "timeline_category": "associations",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_retailleau",
+    "type": "actor",
+    "name": "Bruno Retailleau",
+    "short_name": "Bruno Retailleau",
+    "description": "Défend explicitement le projet Google lors d'une visite à Châteauroux datée du 27 novembre dans le résumé ; incohérence avec la date de collecte, à vérifier.",
+    "roles": [
+      {
+        "label": "Défend explicitement le projet Google lors d'une visite à Châteauroux datée du 27 novembre dans le résumé ; incohérence avec la date de collecte, à vérifier."
+      }
+    ],
+    "categories": [
+      "elus-fav"
+    ],
+    "timeline_category": "elus",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_crublier",
+    "type": "actor",
+    "name": "Arthur Crublier de Fougères",
+    "short_name": "Arthur Crublier de Fougères",
+    "description": "Nouveau maire d'Étrechet, élu le 14 novembre selon le compte rendu du conseil du 17 ; appelle à l'apaisement, reconnaît le caractère clivant des grands projets. Pas de soutien ou refus explicite.",
+    "roles": [
+      {
+        "label": "Nouveau maire d'Étrechet, élu le 14 novembre selon le compte rendu du conseil du 17 ; appelle à l'apaisement, reconnaît le caractère clivant des grands projets. Pas de soutien ou refus explicite."
+      }
+    ],
+    "categories": [
+      "elus-fav"
+    ],
+    "timeline_category": "elus",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_wunsch",
+    "type": "actor",
+    "name": "Mylène Wunsch",
+    "short_name": "Mylène Wunsch",
+    "description": "Conseillère RN, critique au conseil du 17 novembre le passage en force ressenti et la confiance fragilisée ; pas de refus de principe du campus établi.",
+    "roles": [
+      {
+        "label": "Conseillère RN, critique au conseil du 17 novembre le passage en force ressenti et la confiance fragilisée ; pas de refus de principe du campus établi."
+      }
+    ],
+    "categories": [
+      "elus-opp"
+    ],
+    "timeline_category": "elus",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_engie",
+    "type": "actor",
+    "name": "Engie",
+    "short_name": "Engie",
+    "description": "Signe un protocole d'accord avec Google le 13 novembre pour étudier EnR, flexibilité, batteries et chaleur fatale ; partenaire potentiel, sous réserve d'accords ultérieurs.",
+    "roles": [
+      {
+        "label": "Signe un protocole d'accord avec Google le 13 novembre pour étudier EnR, flexibilité, batteries et chaleur fatale ; partenaire potentiel, sous réserve d'accords ultérieurs."
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_neviaski",
+    "type": "actor",
+    "name": "Edouard Neviaski",
+    "short_name": "Edouard Neviaski",
+    "description": "Directeur général adjoint d'Engie, défend une approche énergétique intégrée pour le projet dans le communiqué du 13 novembre.",
+    "roles": [
+      {
+        "label": "Directeur général adjoint d'Engie, défend une approche énergétique intégrée pour le projet dans le communiqué du 13 novembre."
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_karcanias",
+    "type": "actor",
+    "name": "Aris Karcanias",
+    "short_name": "Aris Karcanias",
+    "description": "Responsable énergie et infrastructure EMEA de Google, présente les objectifs de flexibilité, énergie propre et efficacité énergétique pour le projet.",
+    "roles": [
+      {
+        "label": "Responsable énergie et infrastructure EMEA de Google, présente les objectifs de flexibilité, énergie propre et efficacité énergétique pour le projet."
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_arkwright",
+    "type": "actor",
+    "name": "William Arkwright",
+    "short_name": "William Arkwright",
+    "description": "Directeur d'Engie Green, souligne les efforts de Google en matière de décarbonation lors de la table ronde des enjeux globaux.",
+    "roles": [
+      {
+        "label": "Directeur d'Engie Green, souligne les efforts de Google en matière de décarbonation lors de la table ronde des enjeux globaux."
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_reffay",
+    "type": "actor",
+    "name": "Michaël Reffay",
+    "short_name": "Michaël Reffay",
+    "description": "Délégué général de France Datacenter, défend le développement national des centres de données et conteste le risque de conflit d'usage ; pas d'avis individuel explicite sur le seul site.",
+    "roles": [
+      {
+        "label": "Délégué général de France Datacenter, défend le développement national des centres de données et conteste le risque de conflit d'usage ; pas d'avis individuel explicite sur le seul site."
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_france_datacenter",
+    "type": "actor",
+    "name": "France Datacenter",
+    "short_name": "France Datacenter",
+    "description": "Filière représentée par Michaël Reffay à la table ronde ; arguments nationaux, pas de position institutionnelle propre au site établie.",
+    "roles": [
+      {
+        "label": "Filière représentée par Michaël Reffay à la table ronde ; arguments nationaux, pas de position institutionnelle propre au site établie."
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_afonso_marques",
+    "type": "actor",
+    "name": "Victor-Manuel Afonso-Marques",
+    "short_name": "Victor-Manuel Afonso-Marques",
+    "description": "Sociologue intervenant à la table ronde sur les infrastructures numériques, leur logistique mondiale et la contestation ; pas de prise de position locale établie.",
+    "roles": [
+      {
+        "label": "Sociologue intervenant à la table ronde sur les infrastructures numériques, leur logistique mondiale et la contestation ; pas de prise de position locale établie."
+      }
+    ],
+    "categories": [
+      "experts"
+    ],
+    "timeline_category": "other",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_descartes",
+    "type": "actor",
+    "name": "Laurent Descartes",
+    "short_name": "Laurent Descartes",
+    "description": "Assistant à maîtrise d'ouvrage chez Critical Building, présente le 25 novembre le projet, les dispositions paysagères et acoustiques et les retombées envisagées.",
+    "roles": [
+      {
+        "label": "Assistant à maîtrise d'ouvrage chez Critical Building, présente le 25 novembre le projet, les dispositions paysagères et acoustiques et les retombées envisagées."
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_critical_building",
+    "type": "actor",
+    "name": "Critical Building",
+    "short_name": "Critical Building",
+    "description": "Entreprise d'assistance à maîtrise d'ouvrage représentée lors de la visite du 25 novembre ; rôle documenté sans déclaration institutionnelle autonome.",
+    "roles": [
+      {
+        "label": "Entreprise d'assistance à maîtrise d'ouvrage représentée lors de la visite du 25 novembre ; rôle documenté sans déclaration institutionnelle autonome."
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_bouet",
+    "type": "actor",
+    "name": "Xavier Bouet",
+    "short_name": "Xavier Bouet",
+    "description": "Chargé d'étude concertation RTE, présente les scénarios électriques à la visite du 25 novembre ; rôle technique sans position sur le centre.",
+    "roles": [
+      {
+        "label": "Chargé d'étude concertation RTE, présente les scénarios électriques à la visite du 25 novembre ; rôle technique sans position sur le centre."
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_denize",
+    "type": "actor",
+    "name": "Baptiste Denize",
+    "short_name": "Baptiste Denize",
+    "description": "Porte-parole RTE, expose des modalités de financement lors d'un atelier de proximité ; date exacte non établie dans l'extrait, chiffres à rapprocher des périmètres du dossier.",
+    "roles": [
+      {
+        "label": "Porte-parole RTE, expose des modalités de financement lors d'un atelier de proximité ; date exacte non établie dans l'extrait, chiffres à rapprocher des périmètres du dossier."
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_de_belsunce",
+    "type": "actor",
+    "name": "Inès De Belsunce",
+    "short_name": "Inès De Belsunce",
+    "description": "Intervenante à un atelier de proximité, évoque une future charte de participation des entreprises locales ; aucun engagement signé établi.",
+    "roles": [
+      {
+        "label": "Intervenante à un atelier de proximité, évoque une future charte de participation des entreprises locales ; aucun engagement signé établi."
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_ferreira",
+    "type": "actor",
+    "name": "Vincent Ferreira",
+    "short_name": "Vincent Ferreira",
+    "description": "Membre de Google France, décrit les publics rencontrés le 25 novembre au centre commercial ; rôle sans avis personnel explicite.",
+    "roles": [
+      {
+        "label": "Membre de Google France, décrit les publics rencontrés le 25 novembre au centre commercial ; rôle sans avis personnel explicite."
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "timeline_category": "entreprises",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_leaument",
+    "type": "actor",
+    "name": "Philippe Léaument",
+    "short_name": "Philippe Léaument",
+    "description": "Membre d'Ozans dire non, demande le 10 novembre des réponses sur eau, bruit, fioul et emplois ; graphie Léoment dans le chapeau de l'article, identité à confirmer.",
+    "roles": [
+      {
+        "label": "Membre d'Ozans dire non, demande le 10 novembre des réponses sur eau, bruit, fioul et emplois ; graphie Léoment dans le chapeau de l'article, identité à confirmer."
+      }
+    ],
+    "categories": [
+      "opposants"
+    ],
+    "timeline_category": "associations",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_cetra",
+    "type": "actor",
+    "name": "Christophe Cetra",
+    "short_name": "Christophe Cetra",
+    "description": "Lors de la rencontre du marché du 28 novembre, critique l'absence d'études d'impact et les réponses vagues ; refus définitif du site non établi.",
+    "roles": [
+      {
+        "label": "Lors de la rencontre du marché du 28 novembre, critique l'absence d'études d'impact et les réponses vagues ; refus définitif du site non établi."
+      }
+    ],
+    "categories": [
+      "opposants"
+    ],
+    "timeline_category": "associations",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_beal_gellez",
+    "type": "actor",
+    "name": "Svetlan Beal-Gellez",
+    "short_name": "Svetlan Beal-Gellez",
+    "description": "Étudiant en gestion de l'eau, questionne les usages et la part d'IA lors de la rencontre du 28 novembre ; pas de refus explicite.",
+    "roles": [
+      {
+        "label": "Étudiant en gestion de l'eau, questionne les usages et la part d'IA lors de la rencontre du 28 novembre ; pas de refus explicite."
+      }
+    ],
+    "categories": [
+      "experts"
+    ],
+    "timeline_category": "other",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_delattre",
+    "type": "actor",
+    "name": "Pascal Delattre",
+    "short_name": "Pascal Delattre",
+    "description": "Riverain/citoyen cité au marché du 28 novembre, soutient explicitement l'implantation en France plutôt qu'ailleurs ; catégorie modifiée vers acteurs individuels existante.",
+    "roles": [
+      {
+        "label": "Riverain/citoyen cité au marché du 28 novembre, soutient explicitement l'implantation en France plutôt qu'ailleurs ; catégorie modifiée vers acteurs individuels existante."
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "timeline_category": "other",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_villedieu",
+    "type": "actor",
+    "name": "Projet exploratoire de Villedieu-sur-Indre",
+    "short_name": "Projet exploratoire de Villedieu-sur-Indre",
+    "description": "Site miroir évoqué dans la presse le 23 novembre, demande de 1,2 GW et proposition de 67 M€ rapportées, non confirmées par RTE dans l'article ; Google parle de prospection, pas de projet actif parallèle.",
+    "roles": [
+      {
+        "label": "Site miroir évoqué dans la presse le 23 novembre, demande de 1,2 GW et proposition de 67 M€ rapportées, non confirmées par RTE dans l'article ; Google parle de prospection, pas de projet actif parallèle."
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "timeline_category": "other",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_ozans_elbaz",
+    "type": "actor",
+    "name": "Xavier Elbaz",
+    "short_name": "Xavier Elbaz",
+    "description": "Maire de Villedieu-sur-Indre, confirme des échanges mais indique une mise en pause et le refus de vente du propriétaire selon lui. Ne se prononce pas ici sur Ozans.",
+    "roles": [
+      {
+        "label": "Maire de Villedieu-sur-Indre, confirme des échanges mais indique une mise en pause et le refus de vente du propriétaire selon lui. Ne se prononce pas ici sur Ozans."
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "timeline_category": "elus",
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
   }
 ]

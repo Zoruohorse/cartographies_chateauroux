@@ -1,5 +1,5 @@
 {
-  "project_status": "Projet soumis à la concertation préalable CNDP (2 novembre 2026–10 janvier 2027), sans permis final ni mise en service constatés au 7 novembre 2026.",
+  "project_status": "Au 7 décembre 2026 : concertation préalable prévue jusqu'au 10 janvier 2027 ; demande de suspension et démarche juridique annoncées, sans suspension ni recours déposé établis. MoU énergétique Engie–Google conditionnel ; aucun permis final ni mise en service constatés.",
   "project_summary": "Campus Google à Ozans–Étrechet et raccordement RTE; 120 MW initiaux à 225 kV, puis montée en puissance sur 400 kV; 6 à 8 bâtiments envisagés sur 10 à 20 ans.",
   "griefs": [
     {
@@ -104,15 +104,57 @@
       "evidence_ids": [
         "evidence_relecture_20261107_012"
       ]
+    },
+    {
+      "id": "griefs_ozans_20261207_suspension",
+      "title": "Suspension et judiciarisation envisagée",
+      "text": "Coalition de collectifs le 25 novembre, puis sept citoyens mandatent un cabinet le 2 décembre ; demande de données préalables et d'expertise indépendante. Ne pas confondre démarche auprès des garants et recours juridictionnel déposé.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_5",
+        "evidence_ozans_20261207_8"
+      ]
+    },
+    {
+      "id": "griefs_ozans_20261207_gouvernance",
+      "title": "Gouvernance et dépenses foncières",
+      "text": "Au conseil du 17 novembre, Mylène Wunsch critique le passage en force ressenti, Delphine Chambonneau demande un dialogue renforcé et Éric Domenge-Abeau questionne les dépenses avant l'issue de la concertation.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_18"
+      ]
+    },
+    {
+      "id": "griefs_ozans_20261207_etudes",
+      "title": "PFAS, bruit, biodiversité et chaleur",
+      "text": "Les opposants reprochent l'insuffisance de données chiffrées à l'atelier du 25 novembre ; les nuisances et émissions effectives ne sont pas établies.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_8",
+        "evidence_ozans_20261207_33",
+        "evidence_ozans_20261207_29",
+        "evidence_ozans_20261207_31"
+      ]
+    },
+    {
+      "id": "griefs_ozans_20261207_usages",
+      "title": "Utilité des usages et souveraineté",
+      "text": "Interrogations sur IA imposée, usages réels et maîtrise des données ; les représentants de Google défendent les services numériques. Les propos restent attribués.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_16",
+        "evidence_ozans_20261207_2",
+        "evidence_ozans_20261207_4",
+        "evidence_ozans_20261207_21"
+      ]
     }
   ],
   "vigilance": [
     {
       "id": "vigilance_qual_1",
       "title": "Concertation en cours",
-      "text": "Du 2 novembre 2026 au 10 janvier 2027. Le 7 novembre, la première réunion du 9 novembre n'a pas encore eu lieu; ne pas présenter un bilan ou un avis final.",
+      "text": "Concertation prévue du 2 novembre 2026 au 10 janvier 2027. Première réunion tenue le 9 novembre ; demande de suspension et démarche juridique le 2 décembre, aucune suspension établie.",
       "evidence_ids": [
-        "evidence_chateauroux_20261107_052"
+        "evidence_chateauroux_20261107_052",
+        "evidence_ozans_20261207_5",
+        "evidence_ozans_20261207_8",
+        "evidence_ozans_20261207_35"
       ]
     },
     {
@@ -247,6 +289,65 @@
       "evidence_ids": [
         "evidence_relecture_20261107_021",
         "evidence_relecture_20261107_020"
+      ]
+    },
+    {
+      "id": "vigilance_ozans_20261207_recours",
+      "title": "Statut exact de la démarche juridique",
+      "text": "Sept citoyens ont mandaté un cabinet d'avocats ; demande de suspension aux garants et à la CNDP. Aucun dépôt au tribunal ni décision de suspension prouvés.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_5"
+      ]
+    },
+    {
+      "id": "vigilance_ozans_20261207_mou",
+      "title": "MoU énergétique et chaleur fatale",
+      "text": "Le protocole Engie–Google n'est pas un contrat de fourniture. Aucun volume de chaleur, température, raccordement de consommateurs, puissance renouvelable ni calendrier contractualisés.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_23",
+        "evidence_ozans_20261207_19",
+        "evidence_ozans_20261207_24",
+        "evidence_ozans_20261207_27"
+      ]
+    },
+    {
+      "id": "vigilance_ozans_20261207_villedieu",
+      "title": "Projet miroir distinct",
+      "text": "Les 1 200 MW et 67 M€ de Villedieu-sur-Indre sont des informations de presse ; Google confirme seulement une exploration sans décision. Ne pas les ajouter au dimensionnement d'Ozans.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_12",
+        "evidence_ozans_20261207_14"
+      ]
+    },
+    {
+      "id": "vigilance_ozans_20261207_financement",
+      "title": "Financement et périmètre des ouvrages électriques",
+      "text": "Les résumés de presse diffèrent sur le financement des 125 M€ : article 26 évoque 70 % pour la première liaison et 100 % pour la seconde ; article 37 évoque une prise en charge globale par Google. Revenir aux conventions et au dossier pour qualifier les périmètres ; aucune répercussion tarifaire chiffrée établie.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_26",
+        "evidence_ozans_20261207_37",
+        "evidence_ozans_20261207_39"
+      ]
+    },
+    {
+      "id": "vigilance_ozans_20261207_participation",
+      "title": "Comptages non cumulables et non représentatifs",
+      "text": "640–700 participants à la réunion du 9 novembre selon les médias ; 800 et 1 500 estimés pour la manifestation du 17 octobre dans deux sources de nature différente. Les 119 contributions en ligne du 9 novembre ne sont pas un sondage.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_15",
+        "evidence_ozans_20261207_40",
+        "evidence_ozans_20261207_35",
+        "evidence_ozans_20261207_32",
+        "evidence_ozans_20261207_7"
+      ]
+    },
+    {
+      "id": "vigilance_ozans_20261207_dates",
+      "title": "Dates et périmètres à vérifier",
+      "text": "Retailleau : visite du 27 novembre rapportée, date de trouvaille antérieure ; ne pas dater son entrée dans le graphique. Dossier PDF reproduit partiellement dans Excel ; pas de relecture intégrale. Date de trouvaille distincte de publication.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_9",
+        "evidence_ozans_20261207_39"
       ]
     }
   ],
@@ -391,21 +492,80 @@
     {
       "date": "2026-11-08",
       "period_precision": "day",
-      "status": "forecast",
+      "status": "reported",
       "title": "Élections partielles à Étrechet",
-      "details": "Premier tour annoncé ; événement futur au 7 novembre 2026, résultat non encore connu.",
+      "details": "Premier tour annoncé ; événement futur au 7 novembre 2026, résultat non encore connu. Élections partielles suivies de l'élection du nouveau maire le 14 novembre selon le conseil du 17.",
       "evidence_ids": [
-        "evidence_chateauroux_20261107_062"
+        "evidence_chateauroux_20261107_062",
+        "evidence_ozans_20261207_18"
       ]
     },
     {
       "date": "2026-11-09",
       "period_precision": "day",
-      "status": "forecast",
+      "status": "reported",
       "title": "Première réunion publique à Châteauroux",
-      "details": "Réunion annoncée à 18 h 30 par Châteauroux Métropole.",
+      "details": "Première réunion tenue ; 640 à environ 700 participants suivant les médias, nombreuses questions sur impacts, souveraineté, coûts et utilité de la concertation. Pas de cumul des estimations.",
       "evidence_ids": [
-        "evidence_chateauroux_20261107_066"
+        "evidence_chateauroux_20261107_066",
+        "evidence_ozans_20261207_29",
+        "evidence_ozans_20261207_30",
+        "evidence_ozans_20261207_31",
+        "evidence_ozans_20261207_32",
+        "evidence_ozans_20261207_35"
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "period_precision": "day",
+      "status": "reported",
+      "title": "Protocole d'accord Engie–Google",
+      "details": "Études EnR, stockage/flexibilité, infrastructures locales et récupération de chaleur ; conditionné à des accords ultérieurs.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_23",
+        "evidence_ozans_20261207_24",
+        "evidence_ozans_20261207_19"
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "period_precision": "day",
+      "status": "reported",
+      "title": "Table ronde sur les enjeux globaux",
+      "details": "Débat sur usages, énergie et retombées avec experts, filière et opposants.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_21"
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "period_precision": "day",
+      "status": "reported",
+      "title": "Élection du nouveau maire d'Étrechet",
+      "details": "Arthur Crublier de Fougères est élu selon le compte rendu du conseil communautaire du 17 novembre.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_18"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "period_precision": "day",
+      "status": "reported",
+      "title": "Atelier agricole et raccordement à Diors",
+      "details": "Atelier annoncé ; la visite du 25 mentionne un atelier récent sur les fuseaux. Compte rendu détaillé absent.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_28",
+        "evidence_ozans_20261207_10"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "period_precision": "day",
+      "status": "reported",
+      "title": "Débat au conseil communautaire",
+      "details": "Gouvernance, anticipation budgétaire de la ZAC et critiques de passage en force.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_18"
       ]
     },
     {
@@ -416,6 +576,49 @@
       "details": "Fin annoncée de la concertation sur le renforcement du réseau de transport 400 kV de RTE; elle ne clôt pas la concertation Google Ozans, qui court jusqu'en janvier 2027.",
       "evidence_ids": [
         "evidence_relecture_20261107_019"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "period_precision": "day",
+      "status": "reported",
+      "title": "Révélations sur Villedieu-sur-Indre",
+      "details": "Prospection d'un site distinct ; 1,2 GW et 67 M€ rapportés, RTE n'a pas confirmé à France 3 ; Google parle d'exploration.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_14",
+        "evidence_ozans_20261207_12"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "period_precision": "day",
+      "status": "reported",
+      "title": "Atelier environnemental, visite et rencontre de proximité",
+      "details": "Atelier à Déols, visite des ouvrages et rencontre au centre commercial ; appel commun à suspendre la concertation transmis aux garants.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_8",
+        "evidence_ozans_20261207_10",
+        "evidence_ozans_20261207_11"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "period_precision": "day",
+      "status": "reported",
+      "title": "Rencontre au marché de Châteauroux",
+      "details": "Avis critiques et favorables recueillis, non représentatifs de l'opinion.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_7"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "period_precision": "day",
+      "status": "reported",
+      "title": "Démarche juridique pour demander la suspension",
+      "details": "Sept citoyens mandatent un cabinet ; action devant le tribunal administratif seulement envisagée.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_5"
       ]
     },
     {
@@ -477,9 +680,11 @@
     {
       "label": "Raccordement ultérieur",
       "value": "300 MW à 400 kV puis 1 200 MW possibles",
-      "qualifier": "Capacités de raccordement projetées et conditionnelles; ne pas en déduire l'énergie annuelle.",
+      "qualifier": "Capacités de raccordement projetées et conditionnelles; ne pas en déduire l'énergie annuelle. Le chiffre de 1 300 MW repris par Next n'est pas substitué aux 1 200 MW à 400 kV du dossier ; préciser les périmètres.",
       "evidence_ids": [
-        "evidence_chateauroux_20261107_051"
+        "evidence_chateauroux_20261107_051",
+        "evidence_ozans_20261207_36",
+        "evidence_ozans_20261207_39"
       ]
     },
     {
@@ -501,9 +706,12 @@
     {
       "label": "Concertation CNDP",
       "value": "2 novembre 2026 – 10 janvier 2027",
-      "qualifier": "Bilan non encore publié au 7 novembre 2026.",
+      "qualifier": "Réunion d'ouverture tenue le 9 novembre ; demande de suspension le 25 novembre et démarche juridique le 2 décembre. Aucune suspension ni bilan final établis.",
       "evidence_ids": [
-        "evidence_chateauroux_20261107_052"
+        "evidence_chateauroux_20261107_052",
+        "evidence_ozans_20261207_5",
+        "evidence_ozans_20261207_8",
+        "evidence_ozans_20261207_35"
       ]
     },
     {
@@ -530,6 +738,25 @@
       "evidence_ids": [
         "evidence_relecture_20261107_021",
         "evidence_relecture_20261107_020"
+      ]
+    },
+    {
+      "label": "Partenariat énergétique",
+      "value": "MoU Google–Engie du 13 novembre",
+      "qualifier": "EnR, flexibilité, stockage, chaleur fatale et actions locales à étudier ; pas de contrat définitif ni capacité installée.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_23",
+        "evidence_ozans_20261207_19",
+        "evidence_ozans_20261207_24"
+      ]
+    },
+    {
+      "label": "Prospection distincte : Villedieu-sur-Indre",
+      "value": "1,2 GW rapportés / 67 M€ rapportés",
+      "qualifier": "Site exploratoire, non décision d'investissement ; RTE n'avait pas confirmé à France 3. Ne pas additionner avec Ozans.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_12",
+        "evidence_ozans_20261207_14"
       ]
     }
   ]

@@ -2,8 +2,8 @@
   "id": "project_google_ozans",
   "title": "Cartographie interactive — Data Center Google Ozans",
   "subtitle": "Campus Google à Ozans / Étrechet : concertation CNDP, raccordements RTE, positions attribuées et enjeux territoriaux.",
-  "last_updated": "2026-11-07",
-  "data_notice": "Qualification au 7 novembre 2026 : positions et relations rattachées à des sources URL, réserves et griefs attribués. Des articles proviennent du texte fourni dans Châteauroux.xlsx et ne sont pas tous vérifiés indépendamment en ligne. Lénéo est un projet distinct. La concertation est en cours; élections partielles d'Étrechet et décision finale non acquises. Relecture nominative du 7 novembre : sources mal attribuées corrigées (Godet, Chatelain, Écologistes, Chambre d'agriculture, LFI). CGT Indre exclue, témoignage d'un agriculteur ajouté ; regroupement politique de Châteauroux rectifié. Relecture exhaustive des 99 lignes du classeur (identique à la version précédente) le 7 novembre : 13 acteurs/collectifs réintégrés, sources et relations nominatives ajoutées, distinction entre moratoire et refus formel du site. Les déclarations du Nouvel Obs proviennent du texte de presse transmis, sans réouverture intégrale de la page payante.",
+  "last_updated": "2026-12-07",
+  "data_notice": "Mise à jour au 7 décembre 2026 à partir de 41 ressources du tableur : sources et positions attribuées ; reprises et résumés non vérifiés indépendamment en ligne. Démarche juridique distincte d'un recours déposé, MoU distinct d'un contrat définitif, Villedieu-sur-Indre distinct d'Ozans. Le graphique compte les premiers repères datés disponibles et non une histoire exhaustive des positions.",
   "griefs": [
     {
       "id": "grief_qual_1",
@@ -77,10 +77,79 @@
       "evidence_ids": [
         "evidence_chateauroux_20261107_057"
       ]
+    },
+    {
+      "id": "grief_relecture_9",
+      "title": "👥 Nouveaux collectifs et riverains identifiés",
+      "text": "Le reportage d'octobre documente Stop data center 36 et les Citoyens du Berry, ainsi que les prises de position de Stéphanie Mercier, Michaël Bruneau et Daniel Michaud. La position officielle des Citoyens du Berry reste non établie au-delà des déclarations individuelles de leurs fondateurs.",
+      "evidence_ids": [
+        "evidence_relecture_20261107_002",
+        "evidence_relecture_20261107_003",
+        "evidence_relecture_20261107_004",
+        "evidence_relecture_20261107_005",
+        "evidence_relecture_20261107_006"
+      ]
+    },
+    {
+      "id": "grief_relecture_10",
+      "title": "🏛️ Moratoire national : soutiens et réserves",
+      "text": "Cyrielle Chatelain et Laurent Lhardit participent à la démarche parlementaire de moratoire sur les centres non souverains dans le contexte d'Ozans. Philippe Latombe partage plusieurs critiques mais refuse le moratoire strict. Il ne doit pas être classé comme opposant inconditionnel à Google.",
+      "evidence_ids": [
+        "evidence_relecture_20261107_015",
+        "evidence_relecture_20261107_014",
+        "evidence_relecture_20261107_009"
+      ]
+    },
+    {
+      "id": "grief_relecture_11",
+      "title": "♨️ Chaleur fatale : limites de la valorisation locale",
+      "text": "Loup Cellard estime que le volume possible de chaleur de Google pourrait dépasser largement les besoins de Diors. Cette opinion d'expert souligne la nécessité de justifier un débouché réel, sans prouver une absence future de récupération.",
+      "evidence_ids": [
+        "evidence_relecture_20261107_012"
+      ]
+    },
+    {
+      "id": "griefs_ozans_20261207_suspension",
+      "title": "Suspension et judiciarisation envisagée",
+      "text": "Coalition de collectifs le 25 novembre, puis sept citoyens mandatent un cabinet le 2 décembre ; demande de données préalables et d'expertise indépendante. Ne pas confondre démarche auprès des garants et recours juridictionnel déposé.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_5",
+        "evidence_ozans_20261207_8"
+      ]
+    },
+    {
+      "id": "griefs_ozans_20261207_gouvernance",
+      "title": "Gouvernance et dépenses foncières",
+      "text": "Au conseil du 17 novembre, Mylène Wunsch critique le passage en force ressenti, Delphine Chambonneau demande un dialogue renforcé et Éric Domenge-Abeau questionne les dépenses avant l'issue de la concertation.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_18"
+      ]
+    },
+    {
+      "id": "griefs_ozans_20261207_etudes",
+      "title": "PFAS, bruit, biodiversité et chaleur",
+      "text": "Les opposants reprochent l'insuffisance de données chiffrées à l'atelier du 25 novembre ; les nuisances et émissions effectives ne sont pas établies.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_8",
+        "evidence_ozans_20261207_33",
+        "evidence_ozans_20261207_29",
+        "evidence_ozans_20261207_31"
+      ]
+    },
+    {
+      "id": "griefs_ozans_20261207_usages",
+      "title": "Utilité des usages et souveraineté",
+      "text": "Interrogations sur IA imposée, usages réels et maîtrise des données ; les représentants de Google défendent les services numériques. Les propos restent attribués.",
+      "evidence_ids": [
+        "evidence_ozans_20261207_16",
+        "evidence_ozans_20261207_2",
+        "evidence_ozans_20261207_4",
+        "evidence_ozans_20261207_21"
+      ]
     }
   ],
   "vigilance": [
-    "Du 2 novembre 2026 au 10 janvier 2027. Le 7 novembre, la première réunion du 9 novembre n'a pas encore eu lieu; ne pas présenter un bilan ou un avis final.",
+    "Concertation prévue du 2 novembre 2026 au 10 janvier 2027. Première réunion tenue le 9 novembre ; demande de suspension et démarche juridique le 2 décembre, aucune suspension établie.",
     "La présentation de Google du 12 octobre précise qu'aucune demande de permis de construire n'était alors déposée; le projet demeure soumis à décisions et instructions.",
     "Distinguer la première alimentation 225 kV 120 MW du raccordement 400 kV ultérieur et de son extension dépendant notamment d'Éguzon–Marmagne.",
     "La ligne nationale 400 kV est présentée comme un projet planifié indépendamment; elle conditionnerait une extension et n'est pas une composante immobilière de Google.",
@@ -91,7 +160,17 @@
     "Le scrutin partiel du 8 novembre 2026 n'a pas encore eu lieu à la date de cette mise à jour; les démissionnaires doivent être présentés comme anciens élus.",
     "Les 100 000 m³ annuels cités dans certaines publications concernent le projet distinct Lénéo et non une consommation observée du centre Google.",
     "La CNDP nomme des garants et garantit l'information; aucune position politique pro-Google ne doit leur être attribuée pour ce seul rôle.",
-    "Les propos de chercheurs ou les missions de CNDP, RTE et des collectivités n'impliquent pas automatiquement un soutien ou une opposition institutionnelle au projet."
+    "Les propos de chercheurs ou les missions de CNDP, RTE et des collectivités n'impliquent pas automatiquement un soutien ou une opposition institutionnelle au projet.",
+    "195 ha dans la promesse de vente, environ 200 ha dans le dossier de concertation Google/RTE, et 212 ha annoncés dans certaines déclarations d'élus et publications de septembre. Il faut distinguer l'emprise étudiée, le foncier négocié et l'artificialisation effectivement autorisée.",
+    "L'article d'octobre cite quatre députés à une présentation parlementaire, mais Philippe Latombe a déclaré qu'il ne signerait pas le moratoire strict. Les positions sur la politique nationale ne sont pas automatiquement des recours individuels contre le dossier d'Ozans.",
+    "Éguzon–Marmagne (ligne nationale 400 kV, concertation 28 septembre–22 novembre 2026) se distingue de la concertation Google Ozans + son raccordement dédié (2 novembre 2026–10 janvier 2027). L'interdépendance technique ne rend pas les deux dossiers équivalents.",
+    "Gil Avérous annonce 1 500 emplois pérennes à terme, sans validation de Google dans le reportage RFI ; le dossier public Google/RTE diffuse des projections moyennes annuelles directes, indirectes et induites. Ne pas substituer ces chiffres les uns aux autres.",
+    "Sept citoyens ont mandaté un cabinet d'avocats ; demande de suspension aux garants et à la CNDP. Aucun dépôt au tribunal ni décision de suspension prouvés.",
+    "Le protocole Engie–Google n'est pas un contrat de fourniture. Aucun volume de chaleur, température, raccordement de consommateurs, puissance renouvelable ni calendrier contractualisés.",
+    "Les 1 200 MW et 67 M€ de Villedieu-sur-Indre sont des informations de presse ; Google confirme seulement une exploration sans décision. Ne pas les ajouter au dimensionnement d'Ozans.",
+    "Les résumés de presse diffèrent sur le financement des 125 M€ : article 26 évoque 70 % pour la première liaison et 100 % pour la seconde ; article 37 évoque une prise en charge globale par Google. Revenir aux conventions et au dossier pour qualifier les périmètres ; aucune répercussion tarifaire chiffrée établie.",
+    "640–700 participants à la réunion du 9 novembre selon les médias ; 800 et 1 500 estimés pour la manifestation du 17 octobre dans deux sources de nature différente. Les 119 contributions en ligne du 9 novembre ne sont pas un sondage.",
+    "Retailleau : visite du 27 novembre rapportée, date de trouvaille antérieure ; ne pas dater son entrée dans le graphique. Dossier PDF reproduit partiellement dans Excel ; pas de relecture intégrale. Date de trouvaille distincte de publication."
   ],
   "source_descriptions": [
     "La Nouvelle République : Source locale centrale sur le projet Google, la concertation, le collectif Ozans dire non et les réactions politiques.",

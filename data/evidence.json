@@ -1063,5 +1063,538 @@
     "verification": "full_text_transmitted_in_spreadsheet_not_independently_reopened",
     "content_status": "attributed",
     "recorded_at": "2026-11-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_2",
+    "type": "attributed_summary",
+    "text": "Transcription fournie : témoignages de riverains sur paysage, bruit, ressources, transparence ; Gil Avérous défend le projet. Même reportage que la reprise Yahoo (ligne 4).",
+    "source_id": "source_ozans_20261207_2",
+    "source_ids": [
+      "source_ozans_20261207_2"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 2",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_3",
+    "type": "attributed_summary",
+    "text": "Témoignage d'Emmanuel sur l'expropriation ancienne de 67 ha pour la ZAC et le projet actuel, et d'Agnès sur le paysage et la biodiversité ; chiffres de transactions rapportés, sans preuve foncière indépendante.",
+    "source_id": "source_ozans_20261207_3",
+    "source_ids": [
+      "source_ozans_20261207_3"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 3",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_4",
+    "type": "attributed_summary",
+    "text": "Reprise du reportage HuffPost ; déclarations nationales d'Emmanuel Macron sur IA et nucléaire, critiques locales de l'implantation. Ne pas déduire d'un soutien national une autorisation du site.",
+    "source_id": "source_ozans_20261207_4",
+    "source_ids": [
+      "source_ozans_20261207_4"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 4",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_5",
+    "type": "attributed_summary",
+    "text": "Le 2 décembre, sept citoyens ont mandaté un cabinet d'avocats pour demander officiellement la suspension à la CNDP et aux garants. Patrice Brunet évoque un éventuel recours administratif et demande études d'impact, expertises indépendantes et débat national. Aucun recours déposé ni suspension obtenue établi.",
+    "source_id": "source_ozans_20261207_5",
+    "source_ids": [
+      "source_ozans_20261207_5"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 5",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_6",
+    "type": "attributed_summary",
+    "text": "Article rétrospectif sur la mobilisation du 17 octobre et l'ouverture de la concertation le 2 novembre ; ne constitue pas un nouvel événement de novembre.",
+    "source_id": "source_ozans_20261207_6",
+    "source_ids": [
+      "source_ozans_20261207_6"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 6",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_7",
+    "type": "attributed_summary",
+    "text": "Le 28 novembre, rencontre de proximité Google/RTE/garants. Christophe Cetra critique l'absence d'études ; Svetlan Beal-Gellez demande des précisions sur les usages ; Pascal Delattre soutient l'implantation en France. Échantillon non représentatif.",
+    "source_id": "source_ozans_20261207_7",
+    "source_ids": [
+      "source_ozans_20261207_7"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 7",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_8",
+    "type": "attributed_summary",
+    "text": "Après l'atelier environnement du 25 novembre, Ozans dire non, Citoyens du Berry, Soulèvements de la Terre, Confédération paysanne et élus démissionnaires demandent ensemble une suspension en attendant un dossier chiffré (chaleur, PFAS, biodiversité, bruit). Bruno Aucante explique la démarche. Indre Nature présente des chiffres, sans être désignée signataire.",
+    "source_id": "source_ozans_20261207_8",
+    "source_ids": [
+      "source_ozans_20261207_8"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 8",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_9",
+    "type": "attributed_summary",
+    "text": "Bruno Retailleau défend le projet à Châteauroux lors de la visite datée du 27 novembre dans le texte ; date de trouvaille du tableur antérieure, incohérence à vérifier.",
+    "source_id": "source_ozans_20261207_9",
+    "source_ids": [
+      "source_ozans_20261207_9"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 9",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_10",
+    "type": "attributed_summary",
+    "text": "Visite du 25 novembre avec environ 30 personnes. Laurent Descartes (Critical Building) présente bâtiments 12–13 m, merlons, espaces verts et mesures acoustiques préalables ; Xavier Bouet (RTE) décrit les fuseaux et ouvrages. Distinguer raccordement dédié et Éguzon–Marmagne.",
+    "source_id": "source_ozans_20261207_10",
+    "source_ids": [
+      "source_ozans_20261207_10"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 10",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_11",
+    "type": "attributed_summary",
+    "text": "Rencontre du 25 novembre au centre commercial Saint-Jacques, Vincent Ferreira (Google France) décrit la diversification des publics ; questions de jeunes et habitants, sans sondage représentatif.",
+    "source_id": "source_ozans_20261207_11",
+    "source_ids": [
+      "source_ozans_20261207_11"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 11",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_12",
+    "type": "attributed_summary",
+    "text": "Reprise Mediapart : demande de raccordement de 1,2 GW à Villedieu-sur-Indre, proposition RTE de 67 M€ sur 7–8 ans rapportée. Google qualifie les sites d'exploratoires, sans décision finale ni projets parallèles actifs. Erreur d'unité foncière dans l'article (acres) non reprise.",
+    "source_id": "source_ozans_20261207_12",
+    "source_ids": [
+      "source_ozans_20261207_12"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 12",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_13",
+    "type": "attributed_summary",
+    "text": "Analyse juridique de la participation et des suites possibles ; pétition de plus de 18 000 signatures rapportée de seconde main, non décompte vérifié. La concertation ne vaut pas autorisation.",
+    "source_id": "source_ozans_20261207_13",
+    "source_ids": [
+      "source_ozans_20261207_13"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 13",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_14",
+    "type": "attributed_summary",
+    "text": "Le 23 novembre, reprise des révélations Mediapart ; Xavier Elbaz confirme des échanges mais dit le site en pause et le propriétaire opposé à la vente. RTE n'avait pas confirmé à ce média. Villedieu distinct d'Ozans.",
+    "source_id": "source_ozans_20261207_14",
+    "source_ids": [
+      "source_ozans_20261207_14"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 14",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_15",
+    "type": "attributed_summary",
+    "text": "Retour sur la marche du 17 octobre : 800 participants selon ce média ; Francis Martinet critique la perte des terres agricoles. Ne pas cumuler avec les autres estimations.",
+    "source_id": "source_ozans_20261207_15",
+    "source_ids": [
+      "source_ozans_20261207_15"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 15",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_16",
+    "type": "attributed_summary",
+    "text": "Retour sur la réunion du 9 novembre : Olivier Delcourt défend les usages numériques ; des habitants contestent les besoins et l'IA imposée. Pas de nouveau rassemblement.",
+    "source_id": "source_ozans_20261207_16",
+    "source_ids": [
+      "source_ozans_20261207_16"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 16",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_17",
+    "type": "attributed_summary",
+    "text": "Reprise du protocole d'accord énergétique conditionnel : EnR, flexibilité, infrastructures locales ; même annonce que le communiqué du 13 novembre.",
+    "source_id": "source_ozans_20261207_17",
+    "source_ids": [
+      "source_ozans_20261207_17"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 17",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_18",
+    "type": "attributed_summary",
+    "text": "Conseil du 17 novembre : nouveau maire Arthur Crublier de Fougères élu le 14, appelle à l'apaisement ; Delphine Chambonneau propose une concertation renforcée des maires, Mylène Wunsch critique le passage en force, Éric Domenge-Abeau questionne 8,67 M€ budgétés et 450 000 € d'études ; Gil Avérous défend l'anticipation.",
+    "source_id": "source_ozans_20261207_18",
+    "source_ids": [
+      "source_ozans_20261207_18"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 18",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_19",
+    "type": "attributed_summary",
+    "text": "Analyse du MoU : pas de volume, température, réseau, calendrier ni débouché contractualisés ; récupération conditionnée à la faisabilité thermique et économique. Ne pas confondre chaleur gratuite et chauffage gratuit.",
+    "source_id": "source_ozans_20261207_19",
+    "source_ids": [
+      "source_ozans_20261207_19"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 19",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_20",
+    "type": "attributed_summary",
+    "text": "Stratégie de dialogue et partenariat Engie ; interrogations sur facture, réseau et souveraineté. Consommation théorique à pleine puissance non assimilable à la consommation réelle.",
+    "source_id": "source_ozans_20261207_20",
+    "source_ids": [
+      "source_ozans_20261207_20"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 20",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_21",
+    "type": "attributed_summary",
+    "text": "Table ronde enjeux globaux du 13 novembre : William Arkwright souligne les efforts de décarbonation ; Shift Project alerte sur les conflits d'usage nationaux ; Michaël Reffay défend la filière ; Victor-Manuel Afonso-Marques analyse la logistique numérique. Francis Martinet questionne les suites du débat.",
+    "source_id": "source_ozans_20261207_21",
+    "source_ids": [
+      "source_ozans_20261207_21"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 21",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_22",
+    "type": "attributed_summary",
+    "text": "Reprise de l'annonce du 13 novembre ; accords ultérieurs nécessaires, sans capacité ni montant contractuels.",
+    "source_id": "source_ozans_20261207_22",
+    "source_ids": [
+      "source_ozans_20261207_22"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 22",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_23",
+    "type": "attributed_summary",
+    "text": "Communiqué du 13 novembre : Edouard Neviaski et Aris Karcanias annoncent un MoU pour étudier EnR additionnelles, batteries, flexibilité, efficacité énergétique locale et chaleur fatale ; aucun contrat de fourniture définitif.",
+    "source_id": "source_ozans_20261207_23",
+    "source_ids": [
+      "source_ozans_20261207_23"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 23",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_24",
+    "type": "attributed_summary",
+    "text": "Précise stockage derrière le point de raccordement ou sur le réseau, chaleur potentiellement mise à disposition gratuitement en amont de la distribution. Volume inconnu.",
+    "source_id": "source_ozans_20261207_24",
+    "source_ids": [
+      "source_ozans_20261207_24"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 24",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_25",
+    "type": "attributed_summary",
+    "text": "Reproduction du même communiqué Engie, pas un deuxième partenariat.",
+    "source_id": "source_ozans_20261207_25",
+    "source_ids": [
+      "source_ozans_20261207_25"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 25",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_26",
+    "type": "attributed_summary",
+    "text": "Atelier de proximité avec le CCAS : Jean-Louis Laure, Sarah Raimond, Inès De Belsunce (charte emploi local envisagée), Baptiste Denize (RTE, répartition financière rapportée 70 % première liaison/100 % seconde). Périmètres financiers à vérifier avec le dossier officiel ; aucun contrat signé.",
+    "source_id": "source_ozans_20261207_26",
+    "source_ids": [
+      "source_ozans_20261207_26"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 26",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_27",
+    "type": "attributed_summary",
+    "text": "MoU conditionnel ; maturité des actions locales non précisée ; premier bâtiment vers 2030.",
+    "source_id": "source_ozans_20261207_27",
+    "source_ids": [
+      "source_ozans_20261207_27"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 27",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_28",
+    "type": "attributed_summary",
+    "text": "Atelier de Diors annoncé pour le 16 novembre sur terres agricoles et raccordement ; visite ultérieure confirme qu'un atelier sur les fuseaux a eu lieu.",
+    "source_id": "source_ozans_20261207_28",
+    "source_ids": [
+      "source_ozans_20261207_28"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 28",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_29",
+    "type": "attributed_summary",
+    "text": "Réunion du 9 novembre : environ 700 participants ; achat foncier présenté comme conditionné au permis du premier bâtiment, réduction d'activité en canicule évoquée, inquiétudes sur bruit et basses fréquences.",
+    "source_id": "source_ozans_20261207_29",
+    "source_ids": [
+      "source_ozans_20261207_29"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 29",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_30",
+    "type": "attributed_summary",
+    "text": "Réunion du 9 novembre, questions sur financement, eau, PFAS, bruit, emplois et souveraineté ; Google dit qu'aucun permis n'est déposé ni décision définitive prise.",
+    "source_id": "source_ozans_20261207_30",
+    "source_ids": [
+      "source_ozans_20261207_30"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 30",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_31",
+    "type": "attributed_summary",
+    "text": "Retour sur le 9 novembre, inquiétudes environnementales et critiques du manque de transparence ; voix favorables également présentes. Estimations d'emploi et eau attribuées aux porteurs.",
+    "source_id": "source_ozans_20261207_31",
+    "source_ids": [
+      "source_ozans_20261207_31"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 31",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_32",
+    "type": "attributed_summary",
+    "text": "Même réunion du 9 novembre, environ 700 participants, préoccupations environnementales et retombées économiques.",
+    "source_id": "source_ozans_20261207_32",
+    "source_ids": [
+      "source_ozans_20261207_32"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 32",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_33",
+    "type": "attributed_summary",
+    "text": "Le 10 novembre, Philippe Léaument (orthographié Léoment dans le chapeau), membre d'Ozans dire non, demande des garanties sur le captage Montet-Chambon, bruit, eau, secours au fioul et emplois.",
+    "source_id": "source_ozans_20261207_33",
+    "source_ids": [
+      "source_ozans_20261207_33"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 33",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_34",
+    "type": "attributed_summary",
+    "text": "Analyse sectorielle des contentieux et de l'encadrement juridique ; ne prouve pas l'existence d'un recours contre Ozans.",
+    "source_id": "source_ozans_20261207_34",
+    "source_ids": [
+      "source_ozans_20261207_34"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 34",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_35",
+    "type": "attributed_summary",
+    "text": "640 participants selon ce média le 9 novembre ; 119 contributions en ligne alors recensées, environ un tiers favorables selon le résumé. Pas de sondage ni cumul avec les 700 autres estimations.",
+    "source_id": "source_ozans_20261207_35",
+    "source_ids": [
+      "source_ozans_20261207_35"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 35",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_36",
+    "type": "attributed_summary",
+    "text": "URL existante. Évoque 1 300 MW à terme ; le dossier officiel distingue 120 MW initialement, 300 MW puis jusqu'à 1 200 MW sur 400 kV. Ne pas additionner sans justification.",
+    "source_id": "source_qual_w2",
+    "source_ids": [
+      "source_qual_w2"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 36",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_37",
+    "type": "attributed_summary",
+    "text": "8,6 Md€ annoncés, 120 MW initiaux, 400 kV ensuite ; affirmation de financement des 125 M€ d'ouvrages à rapprocher des périmètres et modalités présentés par RTE.",
+    "source_id": "source_ozans_20261207_37",
+    "source_ids": [
+      "source_ozans_20261207_37"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 37",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_38",
+    "type": "attributed_summary",
+    "text": "Ouverture 2 novembre–10 janvier ; premier raccordement 225 kV/120 MW, développement ultérieur conditionnel.",
+    "source_id": "source_ozans_20261207_38",
+    "source_ids": [
+      "source_ozans_20261207_38"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 38",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_39",
+    "type": "attributed_summary",
+    "text": "URL déjà référencée. Extrait du dossier : 120 MW initialement, phase suivante 300 MW, jusqu'à 1 200 MW à 400 kV grâce à Éguzon–Marmagne. Extrait Excel limité à 32 767 caractères ; pas de prétention à une relecture intégrale du PDF.",
+    "source_id": "source_qual_w5",
+    "source_ids": [
+      "source_qual_w5"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 39",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_40",
+    "type": "attributed_summary",
+    "text": "Reprise militante de la manifestation du 17 octobre ; environ 1 500 selon cette source, à comparer aux autres comptages. Jugements attribués, pas de nouveau rassemblement.",
+    "source_id": "source_ozans_20261207_40",
+    "source_ids": [
+      "source_ozans_20261207_40"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 40",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_41",
+    "type": "attributed_summary",
+    "text": "Plateforme ouverte le 2 novembre, jusqu'au 10 janvier 2027 ; aucun projet définitivement acté.",
+    "source_id": "source_ozans_20261207_41",
+    "source_ids": [
+      "source_ozans_20261207_41"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 41",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "evidence_ozans_20261207_42",
+    "type": "attributed_summary",
+    "text": "Contexte national : démissions d'Étrechet et moratoire des data centers non souverains défendu par François Ruffin ; distinct d'une interdiction locale acquise.",
+    "source_id": "source_ozans_20261207_42",
+    "source_ids": [
+      "source_ozans_20261207_42"
+    ],
+    "source_status": "qualified",
+    "verification": "texte_ou_resume_fourni_excel_non_reouvert",
+    "location": "MAJ - Châteauroux - 07-12-2026.xlsx, ligne 42",
+    "recorded_at": "2026-12-07"
   }
 ]

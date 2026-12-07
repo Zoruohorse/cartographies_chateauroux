@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-07",
+  "file": "MAJ - Châteauroux - 07-12-2026.xlsx",
+  "before": {
+    "actors": 64,
+    "claims": 62,
+    "evidence": 87,
+    "relations": 71,
+    "sources": 42,
+    "timeline": 43,
+    "milestones": 18
+  },
+  "after": {
+    "actors": 90,
+    "claims": 88,
+    "evidence": 128,
+    "relations": 115,
+    "sources": 81,
+    "timeline": 68,
+    "milestones": 27
+  },
+  "updatedActors": 19,
+  "resources": [
+    {
+      "line": 2,
+      "source_id": "source_ozans_20261207_2",
+      "evidence_id": "evidence_ozans_20261207_2",
+      "disposition": "nouvelle référence",
+      "summary": "Transcription fournie : témoignages de riverains sur paysage, bruit, ressources, transparence ; Gil Avérous défend le projet. Même reportage que la reprise Yahoo (ligne 4)."
+    },
+    {
+      "line": 3,
+      "source_id": "source_ozans_20261207_3",
+      "evidence_id": "evidence_ozans_20261207_3",
+      "disposition": "nouvelle référence",
+      "summary": "Témoignage d'Emmanuel sur l'expropriation ancienne de 67 ha pour la ZAC et le projet actuel, et d'Agnès sur le paysage et la biodiversité ; chiffres de transactions rapportés, sans preuve foncière indépendante."
+    },
+    {
+      "line": 4,
+      "source_id": "source_ozans_20261207_4",
+      "evidence_id": "evidence_ozans_20261207_4",
+      "disposition": "nouvelle référence",
+      "summary": "Reprise du reportage HuffPost ; déclarations nationales d'Emmanuel Macron sur IA et nucléaire, critiques locales de l'implantation. Ne pas déduire d'un soutien national une autorisation du site."
+    },
+    {
+      "line": 5,
+      "source_id": "source_ozans_20261207_5",
+      "evidence_id": "evidence_ozans_20261207_5",
+      "disposition": "nouvelle référence",
+      "summary": "Le 2 décembre, sept citoyens ont mandaté un cabinet d'avocats pour demander officiellement la suspension à la CNDP et aux garants. Patrice Brunet évoque un éventuel recours administratif et demande études d'impact, expertises indépendantes et débat national. Aucun recours déposé ni suspension obtenue établi."
+    },
+    {
+      "line": 6,
+      "source_id": "source_ozans_20261207_6",
+      "evidence_id": "evidence_ozans_20261207_6",
+      "disposition": "nouvelle référence",
+      "summary": "Article rétrospectif sur la mobilisation du 17 octobre et l'ouverture de la concertation le 2 novembre ; ne constitue pas un nouvel événement de novembre."
+    },
+    {
+      "line": 7,
+      "source_id": "source_ozans_20261207_7",
+      "evidence_id": "evidence_ozans_20261207_7",
+      "disposition": "nouvelle référence",
+      "summary": "Le 28 novembre, rencontre de proximité Google/RTE/garants. Christophe Cetra critique l'absence d'études ; Svetlan Beal-Gellez demande des précisions sur les usages ; Pascal Delattre soutient l'implantation en France. Échantillon non représentatif."
+    },
+    {
+      "line": 8,
+      "source_id": "source_ozans_20261207_8",
+      "evidence_id": "evidence_ozans_20261207_8",
+      "disposition": "nouvelle référence",
+      "summary": "Après l'atelier environnement du 25 novembre, Ozans dire non, Citoyens du Berry, Soulèvements de la Terre, Confédération paysanne et élus démissionnaires demandent ensemble une suspension en attendant un dossier chiffré (chaleur, PFAS, biodiversité, bruit). Bruno Aucante explique la démarche. Indre Nature présente des chiffres, sans être désignée signataire."
+    },
+    {
+      "line": 9,
+      "source_id": "source_ozans_20261207_9",
+      "evidence_id": "evidence_ozans_20261207_9",
+      "disposition": "nouvelle référence",
+      "summary": "Bruno Retailleau défend le projet à Châteauroux lors de la visite datée du 27 novembre dans le texte ; date de trouvaille du tableur antérieure, incohérence à vérifier."
+    },
+    {
+      "line": 10,
+      "source_id": "source_ozans_20261207_10",
+      "evidence_id": "evidence_ozans_20261207_10",
+      "disposition": "nouvelle référence",
+      "summary": "Visite du 25 novembre avec environ 30 personnes. Laurent Descartes (Critical Building) présente bâtiments 12–13 m, merlons, espaces verts et mesures acoustiques préalables ; Xavier Bouet (RTE) décrit les fuseaux et ouvrages. Distinguer raccordement dédié et Éguzon–Marmagne."
+    },
+    {
+      "line": 11,
+      "source_id": "source_ozans_20261207_11",
+      "evidence_id": "evidence_ozans_20261207_11",
+      "disposition": "nouvelle référence",
+      "summary": "Rencontre du 25 novembre au centre commercial Saint-Jacques, Vincent Ferreira (Google France) décrit la diversification des publics ; questions de jeunes et habitants, sans sondage représentatif."
+    },
+    {
+      "line": 12,
+      "source_id": "source_ozans_20261207_12",
+      "evidence_id": "evidence_ozans_20261207_12",
+      "disposition": "nouvelle référence",
+      "summary": "Reprise Mediapart : demande de raccordement de 1,2 GW à Villedieu-sur-Indre, proposition RTE de 67 M€ sur 7–8 ans rapportée. Google qualifie les sites d'exploratoires, sans décision finale ni projets parallèles actifs. Erreur d'unité foncière dans l'article (acres) non reprise."
+    },
+    {
+      "line": 13,
+      "source_id": "source_ozans_20261207_13",
+      "evidence_id": "evidence_ozans_20261207_13",
+      "disposition": "nouvelle référence",
+      "summary": "Analyse juridique de la participation et des suites possibles ; pétition de plus de 18 000 signatures rapportée de seconde main, non décompte vérifié. La concertation ne vaut pas autorisation."
+    },
+    {
+      "line": 14,
+      "source_id": "source_ozans_20261207_14",
+      "evidence_id": "evidence_ozans_20261207_14",
+      "disposition": "nouvelle référence",
+      "summary": "Le 23 novembre, reprise des révélations Mediapart ; Xavier Elbaz confirme des échanges mais dit le site en pause et le propriétaire opposé à la vente. RTE n'avait pas confirmé à ce média. Villedieu distinct d'Ozans."
+    },
+    {
+      "line": 15,
+      "source_id": "source_ozans_20261207_15",
+      "evidence_id": "evidence_ozans_20261207_15",
+      "disposition": "nouvelle référence",
+      "summary": "Retour sur la marche du 17 octobre : 800 participants selon ce média ; Francis Martinet critique la perte des terres agricoles. Ne pas cumuler avec les autres estimations."
+    },
+    {
+      "line": 16,
+      "source_id": "source_ozans_20261207_16",
+      "evidence_id": "evidence_ozans_20261207_16",
+      "disposition": "nouvelle référence",
+      "summary": "Retour sur la réunion du 9 novembre : Olivier Delcourt défend les usages numériques ; des habitants contestent les besoins et l'IA imposée. Pas de nouveau rassemblement."
+    },
+    {
+      "line": 17,
+      "source_id": "source_ozans_20261207_17",
+      "evidence_id": "evidence_ozans_20261207_17",
+      "disposition": "nouvelle référence",
+      "summary": "Reprise du protocole d'accord énergétique conditionnel : EnR, flexibilité, infrastructures locales ; même annonce que le communiqué du 13 novembre."
+    },
+    {
+      "line": 18,
+      "source_id": "source_ozans_20261207_18",
+      "evidence_id": "evidence_ozans_20261207_18",
+      "disposition": "nouvelle référence",
+      "summary": "Conseil du 17 novembre : nouveau maire Arthur Crublier de Fougères élu le 14, appelle à l'apaisement ; Delphine Chambonneau propose une concertation renforcée des maires, Mylène Wunsch critique le passage en force, Éric Domenge-Abeau questionne 8,67 M€ budgétés et 450 000 € d'études ; Gil Avérous défend l'anticipation."
+    },
+    {
+      "line": 19,
+      "source_id": "source_ozans_20261207_19",
+      "evidence_id": "evidence_ozans_20261207_19",
+      "disposition": "nouvelle référence",
+      "summary": "Analyse du MoU : pas de volume, température, réseau, calendrier ni débouché contractualisés ; récupération conditionnée à la faisabilité thermique et économique. Ne pas confondre chaleur gratuite et chauffage gratuit."
+    },
+    {
+      "line": 20,
+      "source_id": "source_ozans_20261207_20",
+      "evidence_id": "evidence_ozans_20261207_20",
+      "disposition": "nouvelle référence",
+      "summary": "Stratégie de dialogue et partenariat Engie ; interrogations sur facture, réseau et souveraineté. Consommation théorique à pleine puissance non assimilable à la consommation réelle."
+    },
+    {
+      "line": 21,
+      "source_id": "source_ozans_20261207_21",
+      "evidence_id": "evidence_ozans_20261207_21",
+      "disposition": "nouvelle référence",
+      "summary": "Table ronde enjeux globaux du 13 novembre : William Arkwright souligne les efforts de décarbonation ; Shift Project alerte sur les conflits d'usage nationaux ; Michaël Reffay défend la filière ; Victor-Manuel Afonso-Marques analyse la logistique numérique. Francis Martinet questionne les suites du débat."
+    },
+    {
+      "line": 22,
+      "source_id": "source_ozans_20261207_22",
+      "evidence_id": "evidence_ozans_20261207_22",
+      "disposition": "nouvelle référence",
+      "summary": "Reprise de l'annonce du 13 novembre ; accords ultérieurs nécessaires, sans capacité ni montant contractuels."
+    },
+    {
+      "line": 23,
+      "source_id": "source_ozans_20261207_23",
+      "evidence_id": "evidence_ozans_20261207_23",
+      "disposition": "nouvelle référence",
+      "summary": "Communiqué du 13 novembre : Edouard Neviaski et Aris Karcanias annoncent un MoU pour étudier EnR additionnelles, batteries, flexibilité, efficacité énergétique locale et chaleur fatale ; aucun contrat de fourniture définitif."
+    },
+    {
+      "line": 24,
+      "source_id": "source_ozans_20261207_24",
+      "evidence_id": "evidence_ozans_20261207_24",
+      "disposition": "nouvelle référence",
+      "summary": "Précise stockage derrière le point de raccordement ou sur le réseau, chaleur potentiellement mise à disposition gratuitement en amont de la distribution. Volume inconnu."
+    },
+    {
+      "line": 25,
+      "source_id": "source_ozans_20261207_25",
+      "evidence_id": "evidence_ozans_20261207_25",
+      "disposition": "nouvelle référence",
+      "summary": "Reproduction du même communiqué Engie, pas un deuxième partenariat."
+    },
+    {
+      "line": 26,
+      "source_id": "source_ozans_20261207_26",
+      "evidence_id": "evidence_ozans_20261207_26",
+      "disposition": "nouvelle référence",
+      "summary": "Atelier de proximité avec le CCAS : Jean-Louis Laure, Sarah Raimond, Inès De Belsunce (charte emploi local envisagée), Baptiste Denize (RTE, répartition financière rapportée 70 % première liaison/100 % seconde). Périmètres financiers à vérifier avec le dossier officiel ; aucun contrat signé."
+    },
+    {
+      "line": 27,
+      "source_id": "source_ozans_20261207_27",
+      "evidence_id": "evidence_ozans_20261207_27",
+      "disposition": "nouvelle référence",
+      "summary": "MoU conditionnel ; maturité des actions locales non précisée ; premier bâtiment vers 2030."
+    },
+    {
+      "line": 28,
+      "source_id": "source_ozans_20261207_28",
+      "evidence_id": "evidence_ozans_20261207_28",
+      "disposition": "nouvelle référence",
+      "summary": "Atelier de Diors annoncé pour le 16 novembre sur terres agricoles et raccordement ; visite ultérieure confirme qu'un atelier sur les fuseaux a eu lieu."
+    },
+    {
+      "line": 29,
+      "source_id": "source_ozans_20261207_29",
+      "evidence_id": "evidence_ozans_20261207_29",
+      "disposition": "nouvelle référence",
+      "summary": "Réunion du 9 novembre : environ 700 participants ; achat foncier présenté comme conditionné au permis du premier bâtiment, réduction d'activité en canicule évoquée, inquiétudes sur bruit et basses fréquences."
+    },
+    {
+      "line": 30,
+      "source_id": "source_ozans_20261207_30",
+      "evidence_id": "evidence_ozans_20261207_30",
+      "disposition": "nouvelle référence",
+      "summary": "Réunion du 9 novembre, questions sur financement, eau, PFAS, bruit, emplois et souveraineté ; Google dit qu'aucun permis n'est déposé ni décision définitive prise."
+    },
+    {
+      "line": 31,
+      "source_id": "source_ozans_20261207_31",
+      "evidence_id": "evidence_ozans_20261207_31",
+      "disposition": "nouvelle référence",
+      "summary": "Retour sur le 9 novembre, inquiétudes environnementales et critiques du manque de transparence ; voix favorables également présentes. Estimations d'emploi et eau attribuées aux porteurs."
+    },
+    {
+      "line": 32,
+      "source_id": "source_ozans_20261207_32",
+      "evidence_id": "evidence_ozans_20261207_32",
+      "disposition": "nouvelle référence",
+      "summary": "Même réunion du 9 novembre, environ 700 participants, préoccupations environnementales et retombées économiques."
+    },
+    {
+      "line": 33,
+      "source_id": "source_ozans_20261207_33",
+      "evidence_id": "evidence_ozans_20261207_33",
+      "disposition": "nouvelle référence",
+      "summary": "Le 10 novembre, Philippe Léaument (orthographié Léoment dans le chapeau), membre d'Ozans dire non, demande des garanties sur le captage Montet-Chambon, bruit, eau, secours au fioul et emplois."
+    },
+    {
+      "line": 34,
+      "source_id": "source_ozans_20261207_34",
+      "evidence_id": "evidence_ozans_20261207_34",
+      "disposition": "nouvelle référence",
+      "summary": "Analyse sectorielle des contentieux et de l'encadrement juridique ; ne prouve pas l'existence d'un recours contre Ozans."
+    },
+    {
+      "line": 35,
+      "source_id": "source_ozans_20261207_35",
+      "evidence_id": "evidence_ozans_20261207_35",
+      "disposition": "nouvelle référence",
+      "summary": "640 participants selon ce média le 9 novembre ; 119 contributions en ligne alors recensées, environ un tiers favorables selon le résumé. Pas de sondage ni cumul avec les 700 autres estimations."
+    },
+    {
+      "line": 36,
+      "source_id": "source_qual_w2",
+      "evidence_id": "evidence_ozans_20261207_36",
+      "disposition": "URL existante",
+      "summary": "URL existante. Évoque 1 300 MW à terme ; le dossier officiel distingue 120 MW initialement, 300 MW puis jusqu'à 1 200 MW sur 400 kV. Ne pas additionner sans justification."
+    },
+    {
+      "line": 37,
+      "source_id": "source_ozans_20261207_37",
+      "evidence_id": "evidence_ozans_20261207_37",
+      "disposition": "nouvelle référence",
+      "summary": "8,6 Md€ annoncés, 120 MW initiaux, 400 kV ensuite ; affirmation de financement des 125 M€ d'ouvrages à rapprocher des périmètres et modalités présentés par RTE."
+    },
+    {
+      "line": 38,
+      "source_id": "source_ozans_20261207_38",
+      "evidence_id": "evidence_ozans_20261207_38",
+      "disposition": "nouvelle référence",
+      "summary": "Ouverture 2 novembre–10 janvier ; premier raccordement 225 kV/120 MW, développement ultérieur conditionnel."
+    },
+    {
+      "line": 39,
+      "source_id": "source_qual_w5",
+      "evidence_id": "evidence_ozans_20261207_39",
+      "disposition": "URL existante",
+      "summary": "URL déjà référencée. Extrait du dossier : 120 MW initialement, phase suivante 300 MW, jusqu'à 1 200 MW à 400 kV grâce à Éguzon–Marmagne. Extrait Excel limité à 32 767 caractères ; pas de prétention à une relecture intégrale du PDF."
+    },
+    {
+      "line": 40,
+      "source_id": "source_ozans_20261207_40",
+      "evidence_id": "evidence_ozans_20261207_40",
+      "disposition": "nouvelle référence",
+      "summary": "Reprise militante de la manifestation du 17 octobre ; environ 1 500 selon cette source, à comparer aux autres comptages. Jugements attribués, pas de nouveau rassemblement."
+    },
+    {
+      "line": 41,
+      "source_id": "source_ozans_20261207_41",
+      "evidence_id": "evidence_ozans_20261207_41",
+      "disposition": "nouvelle référence",
+      "summary": "Plateforme ouverte le 2 novembre, jusqu'au 10 janvier 2027 ; aucun projet définitivement acté."
+    },
+    {
+      "line": 42,
+      "source_id": "source_ozans_20261207_42",
+      "evidence_id": "evidence_ozans_20261207_42",
+      "disposition": "nouvelle référence",
+      "summary": "Contexte national : démissions d'Étrechet et moratoire des data centers non souverains défendu par François Ruffin ; distinct d'une interdiction locale acquise."
+    }
+  ],
+  "limitations": [
+    "Extraits et résumés fournis, non revérifiés en ligne ; PDF tronqué dans Excel.",
+    "Reprises d'un même événement conservées en sources distinctes, pas comptées comme événements distincts.",
+    "Certaines dates exactes et orthographes restent à vérifier ; pas d'invention de date.",
+    "Contrôle référentiel équivalent à validate.py exécuté en JavaScript, pas de test du navigateur."
+  ]
+}

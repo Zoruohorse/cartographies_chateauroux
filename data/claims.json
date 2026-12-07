@@ -6,15 +6,20 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "opposed",
-    "summary": "Le collectif Ozans dire non demande l'abandon du projet Google et la transparence sur le foncier, l'eau et l'électricité.",
+    "summary": "Ozans dire non demande l'abandon du projet ; après l'atelier du 25 novembre, appelle avec d'autres collectifs à suspendre la concertation jusqu'à un dossier chiffré. Un membre, Patrice Brunet, participe à une démarche juridique de sept citoyens le 2 décembre, sans recours déposé établi.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_5",
+      "evidence_ozans_20261207_8",
+      "evidence_ozans_20261207_33",
+      "evidence_ozans_20261207_15",
+      "evidence_ozans_20261207_21",
       "evidence_chateauroux_20261107_001"
     ],
     "valid_from": "2026-05-13",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0002",
@@ -57,15 +62,16 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "opposed",
-    "summary": "La Confédération paysanne de l'Indre appelle explicitement à s'opposer au data center Google le 17 octobre 2026 pour préserver terres, eau et électricité.",
+    "summary": "La Confédération paysanne participe à l'appel commun à suspendre la concertation faute de données environnementales chiffrées ; opposition au projet déjà documentée.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_8",
       "evidence_chateauroux_20261107_004"
     ],
     "valid_from": "2026-10-07",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0005",
@@ -74,15 +80,16 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "opposed",
-    "summary": "Indre Nature a soutenu la mobilisation locale du 17 octobre et animé une discussion portant sur les raisons de s'opposer au campus Google.",
+    "summary": "Indre Nature intervient à l'atelier environnemental du 25 novembre avec des données citées par les opposants. L'association n'est pas explicitement désignée signataire de la demande commune de suspension.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_8",
       "evidence_chateauroux_20261107_005"
     ],
     "valid_from": "2026-10-17",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0006",
@@ -142,15 +149,17 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "opposed",
-    "summary": "Francis Martinet, membre d'Ozans dire non, qualifie le projet de destructeur et dénonce l'absence de réponses suffisantes aux habitants.",
+    "summary": "Francis Martinet, initiateur d'Ozans dire non, critique l'artificialisation et s'interroge sur les suites concrètes de la concertation après la table ronde des enjeux globaux.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_15",
+      "evidence_ozans_20261207_21",
       "evidence_chateauroux_20261107_009"
     ],
     "valid_from": "2026-10-16",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0012",
@@ -195,15 +204,16 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "opposed",
-    "summary": "Éric Domenge-Abeau dénonce le secret autour de Google Ozans, le risque de conflit d'usage électrique et l'impact des liaisons HT, tout en reconnaissant l'utilité possible d'autres data centers.",
+    "summary": "Éric Domenge-Abeau critique le 17 novembre l'anticipation de dépenses de 8,67 M€ et 450 000 € d'études sur la ZAC avant issue de la concertation ; craint une artificialisation inutile.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_18",
       "evidence_chateauroux_20261107_012"
     ],
     "valid_from": "2026-06-30",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0018",
@@ -212,15 +222,19 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "Gil Avérous, maire de Châteauroux et président de la Métropole, défend le projet pour ses retombées économiques et annonce des garanties qui restent à documenter.",
+    "summary": "Gil Avérous défend les retombées économiques et l'anticipation des dépenses d'aménagement ; au conseil communautaire du 17 novembre il conteste les accusations de passage en force.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_18",
+      "evidence_ozans_20261207_3",
+      "evidence_ozans_20261207_16",
+      "evidence_ozans_20261207_9",
       "evidence_chateauroux_20261107_013"
     ],
     "valid_from": "2026-10-28",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0019",
@@ -264,15 +278,19 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "Google porte le projet de centre de données sur la ZAC d'Ozans, annoncé en 6 à 8 bâtiments au maximum sur 10 à 20 ans; les autorisations et investissements finaux restent conditionnels.",
+    "summary": "Google porte le campus, participe aux rencontres publiques et annonce avec Engie le 13 novembre un protocole conditionnel d'études énergétiques. Le groupe déclare que les autres sites explorés dans l'Indre ne constituent pas des projets parallèles actifs.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_23",
+      "evidence_ozans_20261207_12",
+      "evidence_ozans_20261207_30",
+      "evidence_ozans_20261207_7",
       "evidence_chateauroux_20261107_016"
     ],
     "valid_from": "2026-10-12",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0027",
@@ -298,15 +316,17 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "Tricolore Computing, filiale française de Google, figure comme co-maître d'ouvrage dans la décision CNDP relative au campus Ozans.",
+    "summary": "Tricolore Computing est liée au foncier du projet Ozans ; une demande de raccordement de 1,2 GW à Villedieu-sur-Indre est rapportée par la presse, non confirmée indépendamment ; projet distinct et exploratoire.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_12",
+      "evidence_ozans_20261207_14",
       "evidence_chateauroux_20261107_018"
     ],
     "valid_from": "2026-04-01",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0029",
@@ -332,15 +352,20 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "unknown",
-    "summary": "RTE est maître d'ouvrage du raccordement : 120 MW à 225 kV puis 300 MW à 400 kV et une évolution possible vers 1 200 MW à 400 kV; rôle de service public, pas opinion politique.",
+    "summary": "RTE est maître d'ouvrage du raccordement, participe aux réunions et visites ; scénario initial 120 MW à 225 kV, puis 300 MW et jusqu'à 1 200 MW à 400 kV. Les annonces de financement doivent être rapprochées des périmètres précis ; rôle technique, non avis sur l'opportunité du centre.",
     "certainty": "low",
     "status": "role_documented_no_position",
     "evidence_ids": [
+      "evidence_ozans_20261207_39",
+      "evidence_ozans_20261207_38",
+      "evidence_ozans_20261207_10",
+      "evidence_ozans_20261207_26",
+      "evidence_ozans_20261207_37",
       "evidence_chateauroux_20261107_020"
     ],
     "valid_from": "2026-04-01",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0034",
@@ -349,15 +374,18 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "unknown",
-    "summary": "La CNDP a décidé la concertation préalable, nommé trois garants indépendants et validé les modalités; son rôle procédural ne représente pas une prise de position sur l'opportunité du campus.",
+    "summary": "La CNDP garantit la concertation préalable jusqu'au 10 janvier 2027. Une demande de suspension lui est adressée en novembre puis une démarche de sept citoyens est annoncée le 2 décembre ; aucune décision de suspension établie.",
     "certainty": "low",
     "status": "role_documented_no_position",
     "evidence_ids": [
+      "evidence_ozans_20261207_5",
+      "evidence_ozans_20261207_8",
+      "evidence_ozans_20261207_41",
       "evidence_chateauroux_20261107_021"
     ],
     "valid_from": "2026-04-01",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0035",
@@ -383,15 +411,18 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "unknown",
-    "summary": "Jean-Louis Laure est garant indépendant nommé par la CNDP pour la concertation Ozans; la neutralité de son mandat ne doit pas être confondue avec une position politique.",
+    "summary": "Jean-Louis Laure, garant, explique le recours aux rencontres de proximité et aux formats accessibles ; rappelle que la concertation n'est pas un référendum. Aucun avis sur l'opportunité du site.",
     "certainty": "low",
     "status": "role_documented_no_position",
     "evidence_ids": [
+      "evidence_ozans_20261207_7",
+      "evidence_ozans_20261207_26",
+      "evidence_ozans_20261207_35",
       "evidence_chateauroux_20261107_023"
     ],
     "valid_from": "2026-04-01",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0046",
@@ -536,15 +567,16 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "opposed",
-    "summary": "Delphine Chambonneau, élue d'opposition à Châteauroux, vote contre la délibération de juin 2026 relative à la zone d'étude électrique du campus.",
+    "summary": "Delphine Chambonneau demande le 17 novembre une concertation renforcée avec les maires avant intervention sur leur commune ; critique des modalités de gouvernance.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_18",
       "evidence_chateauroux_20261107_033"
     ],
     "valid_from": "2026-06-30",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0068",
@@ -672,15 +704,17 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "Châteauroux Métropole porte la commercialisation du foncier d'Ozans, défend son développement économique et publie la procédure de concertation.",
+    "summary": "Châteauroux Métropole porte le foncier ; débat du 17 novembre sur la gouvernance et le budget annexe de la ZAC (8,67 M€ et 450 000 € d'études évoqués). L'achat par Google reste conditionnel.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_18",
+      "evidence_ozans_20261207_29",
       "evidence_chateauroux_20261107_041"
     ],
     "valid_from": "2025-06-01",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0086",
@@ -706,15 +740,18 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "Sarah Raimond présente le programme Google, souligne que la concertation précède toute demande de permis et défend un développement progressif.",
+    "summary": "Sarah Raimond (orthographiée Raymond dans certaines reprises), cheffe de projet Google, présente les impacts et les mesures envisagées lors des rencontres et de la visite du 25 novembre.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_26",
+      "evidence_ozans_20261207_10",
+      "evidence_ozans_20261207_29",
       "evidence_chateauroux_20261107_043"
     ],
     "valid_from": "2026-10-12",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0114",
@@ -723,15 +760,16 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "opposed",
-    "summary": "François Ruffin, après avoir rencontré les opposants d'Ozans, promeut un moratoire sur les centres de données non souverains et critique la dépendance aux GAFAM.",
+    "summary": "François Ruffin défend un moratoire sur les data centers non souverains ; le dossier Ozans illustre son argumentation nationale. Aucun moratoire adopté n'est établi.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_42",
       "evidence_chateauroux_20261107_044"
     ],
     "valid_from": "2026-10-12",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0115",
@@ -807,16 +845,19 @@
     "project_id": "project_google_ozans",
     "claim_type": "position",
     "topic": "position_globale",
-    "value": "unknown",
-    "summary": "Olivier Delcourt participe à la présentation des aspects opérationnels du futur campus Google le 12 octobre; rôle identifié sans opinion personnelle distincte.",
+    "value": "favorable",
+    "summary": "Olivier Delcourt, cadre Google, défend les usages numériques et présente les mesures de refroidissement, le respect des règles acoustiques et la réduction possible d'activité en canicule ; engagements à vérifier dans les études.",
     "certainty": "low",
     "status": "role_documented_no_position",
     "evidence_ids": [
+      "evidence_ozans_20261207_16",
+      "evidence_ozans_20261207_29",
+      "evidence_ozans_20261207_10",
       "evidence_chateauroux_20261107_049"
     ],
     "valid_from": "2026-10-12",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0016",
@@ -824,16 +865,17 @@
     "project_id": "project_google_ozans",
     "claim_type": "position",
     "topic": "position_globale",
-    "value": "neutral",
-    "summary": "Emmanuel de Saint-Pol, agriculteur cité par Le Monde le 30 mai 2026, regrette la perspective d'un projet industriel sur des terres propices à la culture. Il exprime une réserve sur le choix foncier, sans déclarer explicitement une opposition militante à toute implantation.",
+    "value": "opposed",
+    "summary": "Emmanuel de Saint-Pol, agriculteur, critique les conséquences foncières et paysagères ; France Culture rapporte le témoignage d'un Emmanuel sur une expropriation ancienne de 67 ha pour un précédent aménagement de la ZAC, sans assimiler cette expropriation à Google.",
     "certainty": "high",
     "status": "attributed_or_documented",
     "evidence_ids": [
+      "evidence_ozans_20261207_3",
       "evidence_chateauroux_20261107_067"
     ],
     "valid_from": "2026-05-30",
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0120",
@@ -909,16 +951,17 @@
     "project_id": "project_google_ozans",
     "claim_type": "position",
     "topic": "position_globale",
-    "value": "unknown",
-    "summary": "Le reportage du 8 octobre documente la création des Citoyens du Berry par Stéphanie Mercier et Michaël Bruneau dans le contexte de la contestation d'Ozans. Une déclaration officielle autonome du collectif et sa participation au rassemblement du 17 octobre ne sont pas établies.",
+    "value": "opposed",
+    "summary": "Les Citoyens du Berry, opposés au projet, cosignent l'appel commun à suspendre la concertation après le 25 novembre ; ne pas présumer que leurs fondateurs font partie des sept mandants.",
     "certainty": "low",
     "status": "documented_role_without_site_position",
     "evidence_ids": [
+      "evidence_ozans_20261207_8",
       "evidence_relecture_20261107_005"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_qual_actor_0125",
@@ -1046,14 +1089,466 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "unknown",
-    "summary": "Marie-Pierre Chabenat-Canals indique avoir sollicité The Shift Project et reçu une proposition d'appui technique pour analyser les impacts du projet. Cette assistance rapportée par RFI ne prouve ni soutien ni opposition institutionnelle au campus Google.",
+    "summary": "The Shift Project fournit un éclairage technique et alerte lors de la table ronde sur la croissance nationale des besoins électriques et les conflits d'usage ; aucune opposition institutionnelle propre au seul site n'est déduite.",
     "certainty": "low",
     "status": "documented_role_without_site_position",
     "evidence_ids": [
+      "evidence_ozans_20261207_21",
       "evidence_relecture_20261107_013"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_patrice_brunet",
+    "subject_id": "actor_ozans_patrice_brunet",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Membre d'Ozans dire non, l'un des sept citoyens ayant mandaté un cabinet d'avocats le 2 décembre ; demande suspension et expertises indépendantes.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_5"
+    ],
+    "valid_from": "2026-12-02",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_bruno_aucante",
+    "subject_id": "actor_ozans_bruno_aucante",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Membre d'Ozans dire non, explique la demande de suspendre la concertation jusqu'à production de données chiffrées.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_8"
+    ],
+    "valid_from": "2026-11-25",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_sdt",
+    "subject_id": "actor_ozans_sdt",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Participe à l'appel commun à suspendre la concertation après l'atelier environnemental.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_8"
+    ],
+    "valid_from": "2026-11-25",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_sept_citoyens",
+    "subject_id": "actor_ozans_sept_citoyens",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Groupe de sept citoyens mandatant un cabinet d'avocats pour saisir la CNDP et ses garants ; seul Patrice Brunet est identifié dans l'article. Pas de recours juridictionnel déposé établi.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_5"
+    ],
+    "valid_from": "2026-12-02",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_retailleau",
+    "subject_id": "actor_ozans_retailleau",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "favorable",
+    "summary": "Défend explicitement le projet Google lors d'une visite à Châteauroux datée du 27 novembre dans le résumé ; incohérence avec la date de collecte, à vérifier.",
+    "certainty": "medium",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_9"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_crublier",
+    "subject_id": "actor_ozans_crublier",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Nouveau maire d'Étrechet, élu le 14 novembre selon le compte rendu du conseil du 17 ; appelle à l'apaisement, reconnaît le caractère clivant des grands projets. Pas de soutien ou refus explicite.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_18"
+    ],
+    "valid_from": "2026-11-17",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_wunsch",
+    "subject_id": "actor_ozans_wunsch",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "neutral",
+    "summary": "Conseillère RN, critique au conseil du 17 novembre le passage en force ressenti et la confiance fragilisée ; pas de refus de principe du campus établi.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_18"
+    ],
+    "valid_from": "2026-11-17",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_engie",
+    "subject_id": "actor_ozans_engie",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "favorable",
+    "summary": "Signe un protocole d'accord avec Google le 13 novembre pour étudier EnR, flexibilité, batteries et chaleur fatale ; partenaire potentiel, sous réserve d'accords ultérieurs.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_23",
+      "evidence_ozans_20261207_17",
+      "evidence_ozans_20261207_19",
+      "evidence_ozans_20261207_20",
+      "evidence_ozans_20261207_22",
+      "evidence_ozans_20261207_24",
+      "evidence_ozans_20261207_25",
+      "evidence_ozans_20261207_27"
+    ],
+    "valid_from": "2026-11-13",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_neviaski",
+    "subject_id": "actor_ozans_neviaski",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "favorable",
+    "summary": "Directeur général adjoint d'Engie, défend une approche énergétique intégrée pour le projet dans le communiqué du 13 novembre.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_23"
+    ],
+    "valid_from": "2026-11-13",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_karcanias",
+    "subject_id": "actor_ozans_karcanias",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "favorable",
+    "summary": "Responsable énergie et infrastructure EMEA de Google, présente les objectifs de flexibilité, énergie propre et efficacité énergétique pour le projet.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_23"
+    ],
+    "valid_from": "2026-11-13",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_arkwright",
+    "subject_id": "actor_ozans_arkwright",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "favorable",
+    "summary": "Directeur d'Engie Green, souligne les efforts de Google en matière de décarbonation lors de la table ronde des enjeux globaux.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_21"
+    ],
+    "valid_from": "2026-11-13",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_reffay",
+    "subject_id": "actor_ozans_reffay",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Délégué général de France Datacenter, défend le développement national des centres de données et conteste le risque de conflit d'usage ; pas d'avis individuel explicite sur le seul site.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_21"
+    ],
+    "valid_from": "2026-11-13",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_france_datacenter",
+    "subject_id": "actor_ozans_france_datacenter",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Filière représentée par Michaël Reffay à la table ronde ; arguments nationaux, pas de position institutionnelle propre au site établie.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_21"
+    ],
+    "valid_from": "2026-11-13",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_afonso_marques",
+    "subject_id": "actor_ozans_afonso_marques",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Sociologue intervenant à la table ronde sur les infrastructures numériques, leur logistique mondiale et la contestation ; pas de prise de position locale établie.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_21"
+    ],
+    "valid_from": "2026-11-13",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_descartes",
+    "subject_id": "actor_ozans_descartes",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "favorable",
+    "summary": "Assistant à maîtrise d'ouvrage chez Critical Building, présente le 25 novembre le projet, les dispositions paysagères et acoustiques et les retombées envisagées.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_10"
+    ],
+    "valid_from": "2026-11-25",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_critical_building",
+    "subject_id": "actor_ozans_critical_building",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Entreprise d'assistance à maîtrise d'ouvrage représentée lors de la visite du 25 novembre ; rôle documenté sans déclaration institutionnelle autonome.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_10"
+    ],
+    "valid_from": "2026-11-25",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_bouet",
+    "subject_id": "actor_ozans_bouet",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Chargé d'étude concertation RTE, présente les scénarios électriques à la visite du 25 novembre ; rôle technique sans position sur le centre.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_10"
+    ],
+    "valid_from": "2026-11-25",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_denize",
+    "subject_id": "actor_ozans_denize",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Porte-parole RTE, expose des modalités de financement lors d'un atelier de proximité ; date exacte non établie dans l'extrait, chiffres à rapprocher des périmètres du dossier.",
+    "certainty": "medium",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_26"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_de_belsunce",
+    "subject_id": "actor_ozans_de_belsunce",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Intervenante à un atelier de proximité, évoque une future charte de participation des entreprises locales ; aucun engagement signé établi.",
+    "certainty": "medium",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_26"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_ferreira",
+    "subject_id": "actor_ozans_ferreira",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Membre de Google France, décrit les publics rencontrés le 25 novembre au centre commercial ; rôle sans avis personnel explicite.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_11"
+    ],
+    "valid_from": "2026-11-25",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_leaument",
+    "subject_id": "actor_ozans_leaument",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Membre d'Ozans dire non, demande le 10 novembre des réponses sur eau, bruit, fioul et emplois ; graphie Léoment dans le chapeau de l'article, identité à confirmer.",
+    "certainty": "medium",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_33"
+    ],
+    "valid_from": "2026-11-10",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_cetra",
+    "subject_id": "actor_ozans_cetra",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "neutral",
+    "summary": "Lors de la rencontre du marché du 28 novembre, critique l'absence d'études d'impact et les réponses vagues ; refus définitif du site non établi.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_7"
+    ],
+    "valid_from": "2026-11-28",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_beal_gellez",
+    "subject_id": "actor_ozans_beal_gellez",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "neutral",
+    "summary": "Étudiant en gestion de l'eau, questionne les usages et la part d'IA lors de la rencontre du 28 novembre ; pas de refus explicite.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_7"
+    ],
+    "valid_from": "2026-11-28",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_delattre",
+    "subject_id": "actor_ozans_delattre",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "favorable",
+    "summary": "Riverain/citoyen cité au marché du 28 novembre, soutient explicitement l'implantation en France plutôt qu'ailleurs ; catégorie modifiée vers acteurs individuels existante.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_7"
+    ],
+    "valid_from": "2026-11-28",
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_villedieu",
+    "subject_id": "actor_ozans_villedieu",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Site miroir évoqué dans la presse le 23 novembre, demande de 1,2 GW et proposition de 67 M€ rapportées, non confirmées par RTE dans l'article ; Google parle de prospection, pas de projet actif parallèle.",
+    "certainty": "medium",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_12",
+      "evidence_ozans_20261207_14"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_ozans_elbaz",
+    "subject_id": "actor_ozans_elbaz",
+    "project_id": "project_google_ozans",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Maire de Villedieu-sur-Indre, confirme des échanges mais indique une mise en pause et le refus de vente du propriétaire selon lui. Ne se prononce pas ici sur Ozans.",
+    "certainty": "medium",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_ozans_20261207_14",
+      "evidence_ozans_20261207_12"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
   }
 ]
